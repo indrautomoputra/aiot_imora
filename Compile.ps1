@@ -80,6 +80,11 @@ $script += "`$WinUtilAutounattendXml = @'`r`n$autounattendXml`r`n'@"
 
 $script += Get-Content -Path scripts\main.ps1 -Raw
 
+# irm on PowerShell 5.1 reads the release download as Latin-1, so the script must be ASCII.
+# Sources are ASCII (pester\ascii-source.Tests.ps1); only ConvertTo-Json writes characters like
+# the ellipsis literally, so write those as \uXXXX JSON escapes.
+$script = [regex]::Replace($script, '[^\x00-\x7F]', { param($m) '\u{0:x4}' -f [int][char]$m.Value })
+
 Set-Content -Path aiot-imora.ps1 -Value $script
 
 if ($Run) {
