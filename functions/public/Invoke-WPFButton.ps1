@@ -103,7 +103,7 @@ function Get-WinUtilButtonLabel {
 
     $fallback = ($Button -replace '^WPF', '')
     if ([string]::IsNullOrWhiteSpace($fallback)) {
-        return "WinUtil"
+        return "AIOT IMORA"
     }
     return $fallback
 }

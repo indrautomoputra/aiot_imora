@@ -14,7 +14,7 @@ function Invoke-WPFExportEnvironmentReport {
         $dialog = [System.Windows.Forms.SaveFileDialog]::new()
         $dialog.Title = "Export Environment Report"
         $dialog.Filter = "JSON files (*.json)|*.json"
-        $dialog.FileName = "WinUtilEnvironmentReport_$(Get-Date -Format 'yyyyMMdd').json"
+        $dialog.FileName = "AIOT-IMORA-EnvironmentReport_$(Get-Date -Format 'yyyyMMdd').json"
         $dialog.InitialDirectory = [Environment]::GetFolderPath("Desktop")
 
         if ($dialog.ShowDialog() -ne [System.Windows.Forms.DialogResult]::OK) {

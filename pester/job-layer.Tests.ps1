@@ -748,7 +748,7 @@ Describe "Job queue" {
         $script:sync.JobQueue.Count | Should -Be 0
     }
 
-    It "does not queue while WinUtil is closing" {
+    It "does not queue while AIOT IMORA is closing" {
         $script:sync.ActiveJob = "Install"
         $script:sync.ShuttingDown = $true
 
@@ -830,7 +830,7 @@ Describe "Job queue" {
         $script:started.Count | Should -Be 0
     }
 
-    It "does not start the queue when WinUtil is closing" {
+    It "does not start the queue when AIOT IMORA is closing" {
         foreach ($flag in @("ShuttingDown", "FinishInConsole")) {
             $script:sync.Remove("ShuttingDown")
             $script:sync.Remove("FinishInConsole")
@@ -1049,7 +1049,7 @@ Describe "Job queue" {
         @($script:sync.JobQueue | ForEach-Object Name) | Should -Be @("Late")
     }
 
-    It "does not hold the slot when nothing is queued or WinUtil is closing" {
+    It "does not hold the slot when nothing is queued or AIOT IMORA is closing" {
         $script:sync.ActiveJob = "A"
         $script:sync.ActiveJobToken = "t"
         $null = Clear-WinUtilActiveJob -Token "t"

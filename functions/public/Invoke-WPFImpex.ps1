@@ -62,7 +62,7 @@ function Invoke-WPFImpex {
                     $jsonFile | Out-File -LiteralPath $Config -Force
                     # Keep the path literal when the copied command is pasted into PowerShell.
                     $escapedConfig = [System.Management.Automation.Language.CodeGeneration]::EscapeSingleQuotedStringContent($Config)
-                    "& ([ScriptBlock]::Create((Invoke-RestMethod 'https://github.com/indrautomoputra/aiot_imora/releases/latest/download/winutil.ps1'))) -Config '$escapedConfig'" | Set-Clipboard
+                    "& ([ScriptBlock]::Create((Invoke-RestMethod 'https://github.com/indrautomoputra/aiot_imora/releases/latest/download/aiot-imora.ps1'))) -Config '$escapedConfig'" | Set-Clipboard
                 }
             } catch {
                 Write-Error "An error occurred while exporting: $_"
@@ -88,7 +88,7 @@ function Invoke-WPFImpex {
                         $null -ne $jsonFile.PSObject.Properties["Install"] -and
                         $null -ne $jsonFile.PSObject.Properties["WPFInstall"]
                     if ($isLegacyConfig) {
-                        Write-WinUtilLog -Component "Impex" -Message "Detected legacy WinUtil config structure; flattening import object."
+                        Write-WinUtilLog -Component "Impex" -Message "Detected legacy config structure; flattening import object."
                         # Legacy exports stored checkbox keys in WPFInstall and duplicated package
                         # source metadata in Install. Current package IDs come from the app catalog,
                         # so only the selection-key properties are restored.

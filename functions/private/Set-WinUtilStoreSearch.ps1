@@ -4,7 +4,7 @@ function Set-WinUtilStoreSearch {
     $storeData = "$env:LocalAppData\Packages\Microsoft.WindowsStore_8wekyb3d8bbwe\LocalState"
     if (-not (Test-Path -LiteralPath $storeData)) { return }
 
-    $statePath = 'HKCU:\Software\WinUtil\StoreSearch'
+    $statePath = 'HKCU:\Software\AIOT-IMORA\StoreSearch'
     $stateKey = if (Test-Path -LiteralPath $statePath) { Get-Item -LiteralPath $statePath -ErrorAction Stop }
     $accessSection = [System.Security.AccessControl.AccessControlSections]::Access
     $everyone = [System.Security.Principal.SecurityIdentifier]::new('S-1-1-0')

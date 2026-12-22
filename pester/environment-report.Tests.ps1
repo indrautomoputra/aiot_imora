@@ -178,8 +178,8 @@ Describe "Get-WinUtilEnvironmentReport" {
 
 Describe "Get-WinUtilEnvironmentReportLogsPath" {
     It "swaps the JSON extension for a _logs.txt suffix" {
-        Get-WinUtilEnvironmentReportLogsPath -JsonPath "C:\Reports\WinUtilEnvironmentReport_20260101.json" |
-            Should -Be "C:\Reports\WinUtilEnvironmentReport_20260101_logs.txt"
+        Get-WinUtilEnvironmentReportLogsPath -JsonPath "C:\Reports\AIOT-IMORA-EnvironmentReport_20260101.json" |
+            Should -Be "C:\Reports\AIOT-IMORA-EnvironmentReport_20260101_logs.txt"
     }
 
     It "handles a path with no extension" {

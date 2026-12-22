@@ -29,7 +29,7 @@ function Remove-WinUtilTempScript {
         Removes the temporary script downloaded by windev.ps1.
 
     .DESCRIPTION
-        Deletes the current script only when it is a winutil-*.ps1 file in
+        Deletes the current script only when it is a aiot-imora-*.ps1 file in
         the system temporary directory. This preserves normal file-backed
         and in-memory WinUtil launches.
     #>
@@ -40,7 +40,7 @@ function Remove-WinUtilTempScript {
     if (
         $scriptPath -and
         [IO.Path]::GetDirectoryName($scriptPath) -eq $tempPath -and
-        [IO.Path]::GetFileName($scriptPath) -like 'winutil-*.ps1'
+        [IO.Path]::GetFileName($scriptPath) -like 'aiot-imora-*.ps1'
     ) {
         Remove-Item -LiteralPath $scriptPath -Force -ErrorAction SilentlyContinue
     }

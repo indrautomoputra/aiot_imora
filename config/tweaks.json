@@ -26,8 +26,7 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/activity"
+    ]
   },
   "WPFTweaksHiber": {
     "Content": "Hibernation - Disable",
@@ -55,8 +54,7 @@
     ],
     "UndoScript": [
       "powercfg.exe /hibernate on"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/hiber"
+    ]
   },
   "WPFTweaksWidget": {
     "Content": "Widgets - Remove",
@@ -74,8 +72,7 @@
       Invoke-WinUtilExplorerUpdate -action \"restart\"
       Write-Host \"Removed widgets\"
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/widget"
+    ]
   },
  "WPFTweaksRevertStartMenu": {
     "Content": "Start Menu Previous Layout - Enable",
@@ -90,12 +87,11 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/revertstartmenu"
+    ]
   },
   "WPFTweaksDisableStoreSearch": {
     "Content": "Microsoft Store Recommended Search Results - Disable",
-    "Description": "Blocks Store search catalogs and all new files directly in the Store LocalState folder. This may affect other Store functionality. Undo restores permissions saved by WinUtil; older restrictions without saved state are left unchanged.",
+    "Description": "Blocks Store search catalogs and all new files directly in the Store LocalState folder. This may affect other Store functionality. Undo restores permissions saved by AIOT IMORA; older restrictions without saved state are left unchanged.",
     "category": "Essential Tweaks",
     "panel": "1",
     "InvokeScript": [
@@ -103,8 +99,7 @@
     ],
     "UndoScript": [
       "Set-WinUtilStoreSearch -Undo"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/disablestoresearch"
+    ]
   },
   "WPFTweaksLocation": {
     "Content": "Location Tracking - Disable",
@@ -140,8 +135,7 @@
         "Type": "DWord",
         "OriginalValue": "1"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/location"
+    ]
   },
   "WPFTweaksServices": {
     "Content": "Services - Set to Manual",
@@ -174,8 +168,7 @@
         "StartupType": "Disabled",
         "OriginalType": "Automatic"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/services"
+    ]
   },
   "WPFTweaksSvcHostSplitting": {
     "Content": "svchost.exe Splitting - Disable",
@@ -194,8 +187,7 @@
       # Windows client default (0x380000): splitting back on
       Set-ItemProperty -Path \"HKLM:\\SYSTEM\\CurrentControlSet\\Control\" -Name SvcHostSplitThresholdInKB -Value 3670016 -Type DWord -Force
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/svchostsplitting"
+    ]
   },
   "WPFTweaksBraveDebloat": {
     "Content": "Brave Browser - Debloat",
@@ -287,8 +279,7 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/bravedebloat"
+    ]
   },
   "WPFTweaksDisableWarningForUnsignedRdp": {
     "Content": "RDP Unsigned File Warnings - Disable",
@@ -310,8 +301,7 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/disablewarningforunsignedrdp"
+    ]
   },
   "WPFTweaksEdgeDebloat": {
     "Content": "Microsoft Edge - Debloat",
@@ -438,8 +428,7 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/edgedebloat"
+    ]
   },
   "WPFTweaksConsumerFeatures": {
     "Content": "ConsumerFeatures - Disable",
@@ -454,8 +443,7 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/consumerfeatures"
+    ]
   },
   "WPFTweaksTelemetry": {
     "Content": "Telemetry - Disable",
@@ -602,8 +590,7 @@
       # Enable PowerShell 7 telemetry
       [Environment]::SetEnvironmentVariable('POWERSHELL_TELEMETRY_OPTOUT', '', 'Machine')
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/telemetry"
+    ]
   },
   "WPFTweaksDeliveryOptimization": {
     "Content": "Delivery Optimization - Disable",
@@ -618,8 +605,7 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/deliveryoptimization"
+    ]
   },
   "WPFTweaksRemoveEdge": {
     "Content": "Microsoft Edge - Remove",
@@ -651,8 +637,7 @@
       Write-Host \"Installing Microsoft Edge...\"
       winget install Microsoft.Edge --source winget
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/removeedge"
+    ]
   },
   "WPFTweaksDisableBitLocker": {
     "Content": "BitLocker - Disable",
@@ -672,8 +657,7 @@
     ],
     "UndoScript": [
       "Enable-BitLocker -MountPoint $Env:SystemDrive"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/disablebitlocker"
+    ]
   },
   "WPFTweaksUTC": {
     "Content": "Date & Time - Set Time to UTC",
@@ -688,8 +672,7 @@
         "Type": "QWord",
         "OriginalValue": "0"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/utc"
+    ]
   },
   "WPFTweaksRemoveOneDrive": {
     "Content": "Microsoft OneDrive - Remove",
@@ -824,8 +807,7 @@
           Set-Service -Name OneSyncSvc -StartupType Automatic
       }
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/removeonedrive"
+    ]
   },
   "WPFTweaksRemoveHomeAndGallery": {
     "Content": "File Explorer Home and Gallery - Disable",
@@ -854,8 +836,7 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/removehomeandgallery"
+    ]
   },
   "WPFTweaksDisplay": {
     "Content": "Visual Effects - Set to Best Performance",
@@ -939,8 +920,7 @@
     ],
     "UndoScript": [
       "Remove-ItemProperty -Path \"HKCU:\\Control Panel\\Desktop\" -Name \"UserPreferencesMask\""
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/display"
+    ]
   },
   "WPFTweaksReservedStorage": {
     "Content": "Disable Reserved Storage",
@@ -952,12 +932,11 @@
     ],
     "UndoScript": [
       "DISM /Online /Set-ReservedStorageState /State:Enabled"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/reservedstorage"
+    ]
   },
   "WPFTweaksRestorePoint": {
     "Content": "Restore Point - Create",
-    "Description": "Creates a restore point at runtime in case a revert is needed from WinUtil modifications.",
+    "Description": "Creates a restore point at runtime in case a revert is needed from AIOT IMORA modifications.",
     "category": "Essential Tweaks",
     "panel": "1",
     "Checked": "False",
@@ -976,11 +955,10 @@
           Enable-ComputerRestore -Drive $Env:SystemDrive
       }
 
-      Checkpoint-Computer -Description \"System Restore Point created by WinUtil\" -RestorePointType MODIFY_SETTINGS
+      Checkpoint-Computer -Description \"System Restore Point created by AIOT IMORA\" -RestorePointType MODIFY_SETTINGS
       Write-Host \"System Restore Point Created Successfully\" -ForegroundColor Green
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/restorepoint"
+    ]
   },
   "WPFTweaksEndTaskOnTaskbar": {
     "Content": "End Task With Right Click - Enable",
@@ -995,8 +973,7 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/endtaskontaskbar"
+    ]
   },
   "WPFTweaksStorage": {
     "Content": "Storage Sense - Disable",
@@ -1011,8 +988,7 @@
         "Type": "DWord",
         "OriginalValue": "1"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/storage"
+    ]
   },
   "WPFTweaksWindowsAI": {
     "Content": "Windows AI - Disable And Remove",
@@ -1069,8 +1045,7 @@
 
       Write-Host \"Windows AI Disabled\"
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/windowsai"
+    ]
   },
   "WPFTweaksWPBT": {
     "Content": "Windows Platform Binary Table (WPBT) - Disable",
@@ -1085,8 +1060,7 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/wpbt"
+    ]
   },
   "WPFTweaksPreventDeviceMetadataFromNetwork": {
     "Content": "Prevent Device Companion Apps",
@@ -1101,8 +1075,7 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/preventdevicemetadatafromnetwork"
+    ]
   },
   "WPFTweaksRazerBlock": {
     "Content": "Razer Software Auto-Install - Disable",
@@ -1142,8 +1115,7 @@
       "
       icacls \"$Env:SystemRoot\\Installer\\Razer\" /remove:d *S-1-1-0
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/razerblock"
+    ]
   },
   "WPFTweaksLogiBlock": {
     "Content": "Logitech Download Assistant Auto-Install - Disable",
@@ -1177,8 +1149,7 @@
         if ($LASTEXITCODE -ne 0) { throw \"icacls failed to remove the write-deny rule on $LogiPath (exit code $LASTEXITCODE)\" }
       }
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/logiblock"
+    ]
   },
   "WPFTweaksDisableNotifications": {
     "Content": "System Tray Notifications & Calendar - Disable",
@@ -1200,8 +1171,7 @@
         "Type": "DWord",
         "OriginalValue": "1"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/disablenotifications"
+    ]
   },
   "WPFTweaksBlockAdobeNet": {
     "Content": "Adobe URL Block List - Enable",
@@ -1226,8 +1196,7 @@
       ipconfig /flushdns
       Write-Host 'Removed Adobe url block list from host file'
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/blockadobenet"
+    ]
   },
 
 "WPFTweaksRightClickMenu": {
@@ -1240,8 +1209,7 @@
   ],
   "UndoScript": [
     "Set-WinUtilClassicContextMenu -Undo"
-  ],
-  "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/rightclickmenu"
+  ]
 },
 
   "WPFTweaksDiskCleanup": {
@@ -1254,8 +1222,7 @@
       cleanmgr.exe /d C: /VERYLOWDISK
       Dism.exe /online /Cleanup-Image /StartComponentCleanup /ResetBase
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/diskcleanup"
+    ]
   },
   "WPFTweaksDeleteTempFiles": {
     "Content": "Temporary Files - Remove",
@@ -1280,8 +1247,7 @@
           }
       }
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/deletetempfiles"
+    ]
   },
   "WPFTweaksIPv46": {
     "Content": "IPv6 - Set IPv4 as Preferred",
@@ -1296,8 +1262,7 @@
         "Type": "DWord",
         "OriginalValue": "0"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/ipv46"
+    ]
   },
   "WPFTweaksTeredo": {
     "Content": "Teredo - Disable",
@@ -1318,8 +1283,7 @@
     ],
     "UndoScript": [
       "netsh interface teredo set state default"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/teredo"
+    ]
   },
   "WPFTweaksDisableSearchIndexing": {
     "Content": "Windows Search Indexing - Disable",
@@ -1338,8 +1302,7 @@
     ],
     "UndoScript": [
       "$search = Get-Service -Name WSearch -ErrorAction SilentlyContinue\n      if ($search -and $search.StartType -eq 'Automatic' -and $search.Status -ne 'Running') {\n        Start-Service -Name WSearch -ErrorAction Stop\n      }"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/disablesearchindexing"
+    ]
   },
   "WPFTweaksDisableIPv6": {
     "Content": "IPv6 - Disable",
@@ -1360,8 +1323,7 @@
     ],
     "UndoScript": [
       "Enable-NetAdapterBinding -Name * -ComponentID ms_tcpip6"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/disableipv6"
+    ]
   },
   "WPFTweaksDisableBGapps": {
     "Content": "Background Apps - Disable",
@@ -1376,8 +1338,7 @@
         "Type": "DWord",
         "OriginalValue": "0"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/disablebgapps"
+    ]
   },
   "WPFTweaksDisableExplorerAutoDiscovery": {
     "Content": "File Explorer Automatic Folder Discovery - Disable",
@@ -1393,7 +1354,7 @@
       $bagMRU = \"HKCU:\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\BagMRU\"
 
       # Save current folder views so undo can put them back
-      $backup = \"$Env:LocalAppData\\winutil\\FolderViews\"
+      $backup = \"$Env:LocalAppData\\aiot-imora\\FolderViews\"
       $hasBackup = Test-Path -LiteralPath \"$backup\\Saved\"
       if (!$hasBackup -and ((Test-Path -LiteralPath \"$backup\\Bags.reg\") -or (Test-Path -LiteralPath \"$backup\\BagMRU.reg\"))) {
         Write-Warning \"The folder view backup in $backup is incomplete, leaving folder views untouched\"
@@ -1457,7 +1418,7 @@
 
       # Read the saved folder views once and check them before removing anything.
       # The checked copy is what gets imported, so the file can't be swapped in between
-      $backup = \"$Env:LocalAppData\\winutil\\FolderViews\"
+      $backup = \"$Env:LocalAppData\\aiot-imora\\FolderViews\"
       if (!(Test-Path -LiteralPath \"$backup\\Saved\") -and ((Test-Path -LiteralPath \"$backup\\Bags.reg\") -or (Test-Path -LiteralPath \"$backup\\BagMRU.reg\"))) {
         Write-Warning \"The folder view backup in $backup is incomplete, leaving folder views untouched\"
         return
@@ -1492,7 +1453,7 @@
         $restored = $true
         foreach ($text in $saved) {
           # Only the admin that creates a file in Windows\\Temp can change it
-          $tmp = \"$Env:SystemRoot\\Temp\\winutil-$([guid]::NewGuid()).reg\"
+          $tmp = \"$Env:SystemRoot\\Temp\\aiot-imora-$([guid]::NewGuid()).reg\"
           Set-Content -LiteralPath $tmp -Value $text -Encoding Unicode -ErrorAction Stop
           reg import $tmp 2>&1 | Out-Null
           $restored = $restored -and $LASTEXITCODE -eq 0
@@ -1509,8 +1470,7 @@
 
       Write-Host Please sign out and back in, or restart your computer to apply the changes!
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/disableexplorerautodiscovery"
+    ]
   },
   "WPFToggleDetailedBSoD": {
     "Content": "BSoD Verbose Mode",
@@ -1535,8 +1495,7 @@
         "OriginalValue": "0",
         "DefaultState": "false"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/detailedbsod"
+    ]
   },
   "WPFToggleBatteryPercentage": {
     "Content": "System Tray Battery Percentage",
@@ -1553,8 +1512,7 @@
         "OriginalValue": "<RemoveEntry>",
         "DefaultState": "false"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/batterypercentage"
+    ]
   },
   "WPFToggleDarkMode": {
     "Content": "Dark Theme for Windows",
@@ -1595,8 +1553,7 @@
         Invoke-WinutilThemeChange -theme \"Auto\"
       }
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/darkmode"
+    ]
   },
   "WPFToggleShowExt": {
     "Content": "File Explorer File Extensions",
@@ -1623,8 +1580,7 @@
       "
       Invoke-WinUtilExplorerUpdate -action \"restart\"
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/showext"
+    ]
   },
   "WPFToggleHiddenFiles": {
     "Content": "File Explorer Hidden Files",
@@ -1651,8 +1607,7 @@
       "
       Invoke-WinUtilExplorerUpdate -action \"restart\"
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/hiddenfiles"
+    ]
   },
   "WPFToggleVerboseLogon": {
     "Content": "Logon Verbose Mode",
@@ -1669,8 +1624,7 @@
         "OriginalValue": "0",
         "DefaultState": "false"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/verboselogon"
+    ]
   },
   "WPFToggleNewOutlook": {
     "Content": "Microsoft Outlook New Version",
@@ -1711,8 +1665,7 @@
         "OriginalValue": "<RemoveEntry>",
         "DefaultState": "true"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/newoutlook"
+    ]
   },
     "WPFToggleScrollbars": {
     "Content": "Scrollbars Always Visible",
@@ -1729,8 +1682,7 @@
         "OriginalValue": "1",
         "DefaultState": "false"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/scrollbars"
+    ]
   },
   "WPFMultiplaneOverlay": {
     "Content": "Multiplane Overlay",
@@ -1767,8 +1719,7 @@
           "Fully Disabled": "1"
         }
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/multiplaneoverlay"
+    ]
   },
   "WPFToggleMouseAcceleration": {
     "Content": "Mouse Acceleration",
@@ -1801,8 +1752,7 @@
         "OriginalValue": "0",
         "DefaultState": "true"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/mouseacceleration"
+    ]
   },
   "WPFToggleNumLock": {
     "Content": "Num Lock on Startup",
@@ -1827,8 +1777,7 @@
         "OriginalValue": "0",
         "DefaultState": "false"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/numlock"
+    ]
   },
   "WPFToggleWindowSnapping": {
     "Content": "Window Snapping",
@@ -1845,8 +1794,7 @@
         "OriginalValue": "0",
         "DefaultState": "true"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/windowsnapping"
+    ]
   },
   "WPFToggleStandbyFix": {
     "Content": "S0 Sleep Network Connectivity",
@@ -1863,8 +1811,7 @@
         "OriginalValue": "0",
         "DefaultState": "true"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/standbyfix"
+    ]
   },
   "WPFToggleS3Sleep": {
     "Content": "S3 Sleep",
@@ -1881,8 +1828,7 @@
         "OriginalValue": "<RemoveEntry>",
         "DefaultState": "false"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/s3sleep"
+    ]
   },
   "WPFToggleHideSettingsHome": {
     "Content": "Settings Home Page",
@@ -1899,8 +1845,7 @@
         "OriginalValue": "hide:home",
         "DefaultState": "true"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/hidesettingshome"
+    ]
   },
   "WPFToggleBingSearch": {
     "Content": "Start Menu Bing Search",
@@ -1917,8 +1862,7 @@
         "OriginalValue": "0",
         "DefaultState": "true"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/bingsearch"
+    ]
   },
   "WPFToggleLoginBlur": {
     "Content": "Logon Screen Acrylic Blur",
@@ -1935,8 +1879,7 @@
         "OriginalValue": "1",
         "DefaultState": "true"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/loginblur"
+    ]
   },
   "WPFToggleDisableLockscreen": {
     "Content": "Lock Screen - Disable",
@@ -1952,8 +1895,7 @@
         "Type": "DWord",
         "OriginalValue": "<RemoveEntry>"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/disablelockscreen"
+    ]
   },
   "WPFToggleStartMenuRecommendations": {
     "Content": "Start Menu Recommendations",
@@ -1996,8 +1938,7 @@
       "
       Invoke-WinUtilExplorerUpdate -action \"restart\"
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/startmenurecommendations"
+    ]
   },
   "WPFToggleStickyKeys": {
     "Content": "Sticky Keys",
@@ -2014,8 +1955,7 @@
         "OriginalValue": "58",
         "DefaultState": "true"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/stickykeys"
+    ]
   },
   "WPFToggleTaskbarAlignment": {
     "Content": "Taskbar Centered Icons",
@@ -2042,8 +1982,7 @@
       "
       Invoke-WinUtilExplorerUpdate -action \"restart\"
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/taskbaralignment"
+    ]
   },
   "WPFToggleTaskbarSearch": {
     "Content": "Taskbar Search Icon",
@@ -2060,8 +1999,7 @@
         "OriginalValue": "0",
         "DefaultState": "true"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/taskbarsearch"
+    ]
   },
   "WPFToggleTaskView": {
     "Content": "Taskbar Task View Icon",
@@ -2078,8 +2016,7 @@
         "OriginalValue": "0",
         "DefaultState": "true"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/taskview"
+    ]
   },
   "WPFToggleGameMode": {
     "Content": "Game Mode",
@@ -2104,8 +2041,7 @@
         "OriginalValue": "0",
         "DefaultState": "true"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/gamemode"
+    ]
   },
   "WPFToggleLongPaths": {
     "Content": "Enable Long Paths",
@@ -2122,39 +2058,34 @@
         "OriginalValue": "0",
         "DefaultState": "false"
       }
-    ],
-    "link": "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/longpaths"
+    ]
   },
   "WPFOOSUbutton": {
     "Content": "O&O ShutUp10++ - Run",
-    "Description": "Downloads O&O ShutUp10++ (about 82 MB) from oo-software.com on every click and launches it. Nothing is installed; the file is saved under %LocalAppData%\\winutil.",
+    "Description": "Downloads O&O ShutUp10++ (about 82 MB) from oo-software.com on every click and launches it. Nothing is installed; the file is saved under %LocalAppData%\\aiot-imora.",
     "category": "z__Advanced Tweaks - CAUTION",
     "panel": "1",
-    "Type": "Button",
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/oosubutton"
+    "Type": "Button"
   },
   "WPFchangedns": {
     "Content": "DNS - Set to:",
     "category": "z__Advanced Tweaks - CAUTION",
     "panel": "1",
     "Type": "Combobox",
-    "ComboItems": "Default DHCP Fastest Google Cloudflare Cloudflare_Malware Cloudflare_Malware_Adult Open_DNS Quad9 AdGuard_Ads_Trackers AdGuard_Ads_Trackers_Malware_Adult",
-    "link": "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/changedns"
+    "ComboItems": "Default DHCP Fastest Google Cloudflare Cloudflare_Malware Cloudflare_Malware_Adult Open_DNS Quad9 AdGuard_Ads_Trackers AdGuard_Ads_Trackers_Malware_Adult"
   },
   "WPFAddUltPerf": {
     "Content": "Ultimate Performance Profile - Enable",
     "category": "Performance Plans - NOT FOR LAPTOPS",
     "panel": "2",
     "Type": "Button",
-    "ButtonWidth": "300",
-    "link": "https://winutil.christitus.com/code-reference/tweaks/performance-plans---not-for-laptops/addultperf"
+    "ButtonWidth": "300"
   },
   "WPFRemoveUltPerf": {
     "Content": "Ultimate Performance Profile - Disable",
     "category": "Performance Plans - NOT FOR LAPTOPS",
     "panel": "2",
     "Type": "Button",
-    "ButtonWidth": "300",
-    "link": "https://winutil.christitus.com/code-reference/tweaks/performance-plans---not-for-laptops/removeultperf"
+    "ButtonWidth": "300"
   }
 }

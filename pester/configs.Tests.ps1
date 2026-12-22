@@ -753,7 +753,7 @@ Describe "UI-rendered config entries" {
     It "contains required feature fields and valid configured functions" {
         $feature = Get-WinUtilConfigObject -Name "feature"
         $functionNames = Get-WinUtilTopLevelFunctionNames
-        $requiredFields = @("Content", "category", "panel", "link")
+        $requiredFields = @("Content", "category", "panel")
         $invalidEntries = New-Object System.Collections.Generic.List[string]
 
         foreach ($entry in $feature.PSObject.Properties) {
@@ -791,7 +791,7 @@ Describe "UI-rendered config entries" {
 
     It "contains required tweak fields and valid action metadata" {
         $tweaks = Get-WinUtilConfigObject -Name "tweaks"
-        $requiredFields = @("Content", "category", "panel", "link")
+        $requiredFields = @("Content", "category", "panel")
         $allowedTypes = @("Button", "Combobox", "Toggle", "ToggleButton")
         $allowedServiceStartupTypes = @("Automatic", "AutomaticDelayedStart", "Disabled", "Manual")
         $supportedButtons = Get-WinUtilButtonSwitchNames

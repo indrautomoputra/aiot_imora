@@ -407,7 +407,7 @@ $scripts = @(
 } *&gt;&amp;1 | Out-String -Width 1KB -Stream &gt;&gt; "$env:TEMP\UserOnce.log";
 
 # RunOnce and FirstLogonCommands can overlap. Publish completion after the log is flushed.
-$completionDir = Join-Path $env:LOCALAPPDATA 'WinUtil';
+$completionDir = Join-Path $env:LOCALAPPDATA 'AIOT-IMORA';
 [System.IO.Directory]::CreateDirectory($completionDir) | Out-Null;
 [System.IO.File]::WriteAllText((Join-Path $completionDir 'UserOnce.complete'), '');
         </File>
@@ -552,19 +552,19 @@ $scripts = @(
 } *&gt;&amp;1 | Out-String -Width 1KB -Stream &gt;&gt; "C:\Windows\Setup\Scripts\FirstLogon.log";
 
 # UserOnce may finish first, so keep any completion flag it has already written.
-$completionPath = Join-Path $env:LOCALAPPDATA 'WinUtil\UserOnce.complete';
+$completionPath = Join-Path $env:LOCALAPPDATA 'AIOT-IMORA\UserOnce.complete';
 $deadline = (Get-Date).AddMinutes(5);
-'WinUtil: Waiting for user configuration to finish before restarting (up to 5 minutes).' | Out-File -LiteralPath 'C:\Windows\Setup\Scripts\FirstLogon.log' -Append -ErrorAction Stop;
+'AIOT IMORA: Waiting for user configuration to finish before restarting (up to 5 minutes).' | Out-File -LiteralPath 'C:\Windows\Setup\Scripts\FirstLogon.log' -Append -ErrorAction Stop;
 while( -not (Test-Path -LiteralPath $completionPath -PathType Leaf) ) {
     if( (Get-Date) -ge $deadline ) {
-        $message = 'WinUtil: Timed out waiting for user configuration. Automatic restart skipped. Check %TEMP%\UserOnce.log.';
+        $message = 'AIOT IMORA: Timed out waiting for user configuration. Automatic restart skipped. Check %TEMP%\UserOnce.log.';
         $message | Out-File -LiteralPath 'C:\Windows\Setup\Scripts\FirstLogon.log' -Append -ErrorAction Stop;
         return;
     }
     Start-Sleep -Seconds 1;
 }
 
-$message = 'WinUtil: First-logon customization complete. Restarting the computer.';
+$message = 'AIOT IMORA: First-logon customization complete. Restarting the computer.';
 $message | Out-File -LiteralPath 'C:\Windows\Setup\Scripts\FirstLogon.log' -Append -ErrorAction Stop;
 Restart-Computer -Force;
         </File>

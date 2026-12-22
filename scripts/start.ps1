@@ -169,7 +169,7 @@ if (`$launch.Headless) { `$env:WINUTIL_HEADLESS_CHILD = '1' }
 if (`$launch.ScriptPath) {
     & `$launch.ScriptPath @invokeParameters
 } else {
-    `$remoteScript = [ScriptBlock]::Create((Invoke-RestMethod 'https://github.com/indrautomoputra/aiot_imora/releases/latest/download/winutil.ps1'))
+    `$remoteScript = [ScriptBlock]::Create((Invoke-RestMethod 'https://github.com/indrautomoputra/aiot_imora/releases/latest/download/aiot-imora.ps1'))
     & `$remoteScript @invokeParameters
 }
 "@
@@ -256,12 +256,12 @@ $sync.selectedFeatures = [System.Collections.Generic.List[string]]::new()
 $sync.currentTab = "Install"
 
 $dateTime = Get-Date -Format "yyyy-MM-dd_HH-mm-ss"
-$winutildir = "$env:LocalAppData\winutil"
+$winutildir = "$env:LocalAppData\aiot-imora"
 $sync.winutildir = $winutildir
 
 # Written by Write-WinUtilLog. Not a transcript, as that only records this runspace and misses
 # everything from the UI thread and the jobs.
-$sync.logPath = "$winutildir\logs\winutil_$dateTime.log"
+$sync.logPath = "$winutildir\logs\aiot-imora_$dateTime.log"
 
 $Host.UI.RawUI.WindowTitle = "AIOT IMORA"
 Clear-Host

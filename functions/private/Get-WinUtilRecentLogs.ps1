@@ -27,7 +27,7 @@ function Get-WinUtilRecentLogs {
     }
 
     $cutoff = (Get-Date).AddDays(-$Days)
-    $logFiles = Get-ChildItem -LiteralPath $LogDirectory -Filter "winutil_*.log" -File -ErrorAction Stop |
+    $logFiles = Get-ChildItem -LiteralPath $LogDirectory -Filter "aiot-imora_*.log" -File -ErrorAction Stop |
         Where-Object { $_.LastWriteTime -ge $cutoff } |
         Sort-Object LastWriteTime
 

@@ -11,11 +11,11 @@ Describe "Get-WinUtilRecentLogs" {
         $script:logDir = Join-Path $TestDrive "logs"
         New-Item -Path $script:logDir -ItemType Directory -Force | Out-Null
 
-        $recentPath = Join-Path $script:logDir "winutil_2026-08-20_10-00-00.log"
+        $recentPath = Join-Path $script:logDir "aiot-imora_2026-08-20_10-00-00.log"
         "recent session log" | Out-File -FilePath $recentPath -Encoding utf8
         (Get-Item $recentPath).LastWriteTime = (Get-Date).AddDays(-1)
 
-        $oldPath = Join-Path $script:logDir "winutil_2026-07-01_10-00-00.log"
+        $oldPath = Join-Path $script:logDir "aiot-imora_2026-07-01_10-00-00.log"
         "old session log" | Out-File -FilePath $oldPath -Encoding utf8
         (Get-Item $oldPath).LastWriteTime = (Get-Date).AddDays(-30)
 
@@ -24,7 +24,7 @@ Describe "Get-WinUtilRecentLogs" {
         (Get-Item $unrelatedPath).LastWriteTime = (Get-Date).AddDays(-1)
     }
 
-    It "includes only winutil_*.log files within the day window" {
+    It "includes only aiot-imora_*.log files within the day window" {
         $result = Get-WinUtilRecentLogs -Days 7 -LogDirectory $script:logDir
 
         $result | Should -Match "recent session log"
@@ -35,7 +35,7 @@ Describe "Get-WinUtilRecentLogs" {
     It "prefixes each included file with a header naming it" {
         $result = Get-WinUtilRecentLogs -Days 7 -LogDirectory $script:logDir
 
-        $result | Should -Match "=== winutil_2026-08-20_10-00-00\.log ==="
+        $result | Should -Match "=== aiot-imora_2026-08-20_10-00-00\.log ==="
     }
 
     It "returns an empty string when the log directory does not exist" {
@@ -47,7 +47,7 @@ Describe "Get-WinUtilRecentLogs" {
     It "reads an exact log directory whose name contains wildcard characters" {
         $literalDirectory = Join-Path $TestDrive "logs[1]"
         [System.IO.Directory]::CreateDirectory($literalDirectory) | Out-Null
-        $literalLog = Join-Path $literalDirectory "winutil_2026-08-20_11-00-00.log"
+        $literalLog = Join-Path $literalDirectory "aiot-imora_2026-08-20_11-00-00.log"
         "literal path session log" | Set-Content -LiteralPath $literalLog
         (Get-Item -LiteralPath $literalLog).LastWriteTime = (Get-Date).AddDays(-1)
 

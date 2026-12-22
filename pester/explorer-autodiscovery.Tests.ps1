@@ -6,7 +6,7 @@ BeforeAll {
     $script:explorerTweaks = Get-Content (Join-Path $repoRoot 'config/tweaks.json') -Raw | ConvertFrom-Json
     $script:shellRoot = 'HKCU:\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell'
     $script:bagKeys = @("$script:shellRoot\Bags", "$script:shellRoot\BagMRU")
-    $script:backup = "$Env:LocalAppData\winutil\FolderViews"
+    $script:backup = "$Env:LocalAppData\aiot-imora\FolderViews"
     function Write-WinUtilLog { param($Level, $Component, $Message) }
     function Invoke-WinUtilScript { param($Name, [scriptblock]$ScriptBlock) }
     function reg { param([Parameter(ValueFromRemainingArguments)][string[]]$Arguments) }

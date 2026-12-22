@@ -20,7 +20,7 @@ jobs:
       with:
         persist-credentials: false
 
-    - name: Compile and Syntax check winutil.ps1
+    - name: Compile and Syntax check aiot-imora.ps1
       shell: pwsh
       run: |
         Set-ExecutionPolicy Bypass -Scope Process -Force; ./Compile.ps1

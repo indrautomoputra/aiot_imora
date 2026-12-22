@@ -11,7 +11,7 @@ Alat Windows untuk menyiapkan laptop kantor atau pribadi sekali jalan: pasang ba
 Buka PowerShell atau Terminal sebagai admin, lalu jalankan:
 
 ```ps1
-irm https://github.com/indrautomoputra/aiot_imora/releases/latest/download/winutil.ps1 | iex
+irm https://github.com/indrautomoputra/aiot_imora/releases/latest/download/aiot-imora.ps1 | iex
 ```
 
 Membuka terminal admin: klik kanan Start lalu pilih *Terminal (Admin)*, atau tekan `Windows`, ketik `Terminal`, lalu `Ctrl + Shift + Enter`.
@@ -77,7 +77,7 @@ Cek kesehatan disk, backup dan restore driver, serta simpan profil PC (aplikasi 
 ## Menjalankan preset tanpa GUI
 
 ```powershell
-& ([ScriptBlock]::Create((irm https://github.com/indrautomoputra/aiot_imora/releases/latest/download/winutil.ps1))) -Preset Standard
+& ([ScriptBlock]::Create((irm https://github.com/indrautomoputra/aiot_imora/releases/latest/download/aiot-imora.ps1))) -Preset Standard
 ```
 
 Preset yang tersedia: `Standard`, `Minimal`, `Advanced` (lihat [config/preset.json](config/preset.json)). Profil *Kantor IM* dan *Laptop Pribadi* dijalankan dari Beranda di GUI.
@@ -85,7 +85,7 @@ Preset yang tersedia: `Standard`, `Minimal`, `Advanced` (lihat [config/preset.js
 ## Build dari source
 
 ```powershell
-.\Compile.ps1        # menghasilkan winutil.ps1
+.\Compile.ps1        # menghasilkan aiot-imora.ps1
 .\Compile.ps1 -Run   # build lalu buka GUI (sebagai Administrator)
 ```
 

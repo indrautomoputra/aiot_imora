@@ -62,7 +62,7 @@ function Start-WinUtilJob {
 
     if ($sync.ShuttingDown -or $sync.FinishInConsole) {
         if ($FromQueue) { Reset-WinUtilJobHandoff }
-        Write-WinUtilLog -Level "WARN" -Component $Name -Message "Refused to start $Name, WinUtil is closing."
+        Write-WinUtilLog -Level "WARN" -Component $Name -Message "Refused to start $Name, AIOT IMORA is closing."
         return $null
     }
 
@@ -101,7 +101,7 @@ function Start-WinUtilJob {
         # Closing can win while the signature is built or this caller waits for the lock.
         if ($sync.ShuttingDown -or $sync.FinishInConsole) {
             if ($FromQueue) { $sync.JobHandoff = $false }
-            Write-WinUtilLog -Level "WARN" -Component $Name -Message "Refused to start $Name, WinUtil is closing."
+            Write-WinUtilLog -Level "WARN" -Component $Name -Message "Refused to start $Name, AIOT IMORA is closing."
             return $null
         }
         if ($FromQueue) {
@@ -149,7 +149,7 @@ function Start-WinUtilJob {
     }
 
     if ($blockedBy) {
-        Show-WinUtilMessage -Message "$blockedBy is still running. Wait for it to finish before starting another action." -Title "WinUtil" -Button "OK" -Icon "Warning" | Out-Null
+        Show-WinUtilMessage -Message "$blockedBy is still running. Wait for it to finish before starting another action." -Title "AIOT IMORA" -Button "OK" -Icon "Warning" | Out-Null
         return $null
     }
 

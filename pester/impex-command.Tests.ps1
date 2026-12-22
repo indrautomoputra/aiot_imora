@@ -38,7 +38,7 @@ Describe "Exported configuration clipboard command" {
 
         $result | Should -Be $configPath
         Should -Invoke Invoke-RestMethod -Times 1 -Exactly -ParameterFilter {
-            $Uri -eq 'https://github.com/indrautomoputra/aiot_imora/releases/latest/download/winutil.ps1'
+            $Uri -eq 'https://github.com/indrautomoputra/aiot_imora/releases/latest/download/aiot-imora.ps1'
         }
     }
 }

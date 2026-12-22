@@ -37,7 +37,7 @@ function Invoke-WPFRunspace {
         # The lifecycle lock keeps the final shutdown check, invocation start, and registration
         # atomic with pool closure. Otherwise shutdown can miss a newly started invocation.
         if ($sync.ShuttingDown) {
-            Write-WinUtilLog -Level "WARN" -Component "UI" -Message "Refused to start background work, WinUtil is closing."
+            Write-WinUtilLog -Level "WARN" -Component "UI" -Message "Refused to start background work, AIOT IMORA is closing."
             return $null
         }
 

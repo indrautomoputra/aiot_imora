@@ -8,8 +8,7 @@
       "NetFx4-AdvSrvs",
       "NetFx3"
     ],
-    "InvokeScript": [],
-    "link": "https://winutil.christitus.com/code-reference/features/features/dotnet"
+    "InvokeScript": []
   },
   "WPFFixesNTPPool": {
     "Content": "NTP Server - Enable",
@@ -18,8 +17,7 @@
     "panel": "1",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFFixesNTPPool",
-    "link": "https://winutil.christitus.com/code-reference/features/fixes/ntppool"
+    "function": "Invoke-WPFFixesNTPPool"
   },
   "WPFFeatureshyperv": {
     "Content": "Hyper-V - Enable",
@@ -28,8 +26,7 @@
     "panel": "1",
     "feature": [
       "Microsoft-Hyper-V-All"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/features/hyperv"
+    ]
   },
   "WPFFeatureslegacymedia": {
     "Content": "Legacy Media Components (WMP, DirectPlay) - Enable",
@@ -42,8 +39,7 @@
       "DirectPlay",
       "LegacyComponents"
     ],
-    "InvokeScript": [],
-    "link": "https://winutil.christitus.com/code-reference/features/features/legacymedia"
+    "InvokeScript": []
   },
   "WPFFeaturewsl": {
     "Content": "Windows Subsystem for Linux (WSL) - Enable",
@@ -54,8 +50,7 @@
       "VirtualMachinePlatform",
       "Microsoft-Windows-Subsystem-Linux"
     ],
-    "InvokeScript": [],
-    "link": "https://winutil.christitus.com/code-reference/features/features/wsl"
+    "InvokeScript": []
   },
   "WPFFeaturenfs": {
     "Content": "Network File System (NFS) - Enable",
@@ -73,8 +68,7 @@
       "Set-ItemProperty -Path 'HKLM:\\SOFTWARE\\Microsoft\\ClientForNFS\\CurrentVersion\\Default' -Name 'AnonymousGID' -Type DWord -Value 0",
       "nfsadmin client start",
       "nfsadmin client localhost config fileaccess=755 SecFlavors=+sys -krb5 -krb5i"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/features/nfs"
+    ]
   },
   "WPFFeatureRegBackup": {
     "Content": "Registry Backup (Daily Task 12:30am) - Enable",
@@ -90,8 +84,7 @@
       $trigger = New-ScheduledTaskTrigger -Daily -At 00:30
       Register-ScheduledTask -Action $action -Trigger $trigger -TaskName 'AutoRegBackup' -Description 'Create System Registry Backups' -User 'System'
       "
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/features/regbackup"
+    ]
   },
   "WPFFeatureEnableLegacyRecovery": {
     "Content": "Legacy F8 Boot Recovery - Enable",
@@ -101,8 +94,7 @@
     "feature": [],
     "InvokeScript": [
       "bcdedit /set bootmenupolicy legacy"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/features/enablelegacyrecovery"
+    ]
   },
   "WPFFeatureDisableLegacyRecovery": {
     "Content": "Legacy F8 Boot Recovery - Disable",
@@ -112,8 +104,7 @@
     "feature": [],
     "InvokeScript": [
       "bcdedit /set bootmenupolicy standard"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/features/disablelegacyrecovery"
+    ]
   },
   "WPFFeaturesSandbox": {
     "Content": "Windows Sandbox - Enable",
@@ -122,8 +113,7 @@
     "panel": "1",
     "feature": [
       "Containers-DisposableClientVM"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/features/sandbox"
+    ]
   },
   "WPFFeatureInstall": {
     "Content": "Install Features",
@@ -131,8 +121,7 @@
     "panel": "1",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFFeatureInstall",
-    "link": "https://winutil.christitus.com/code-reference/features/features/install"
+    "function": "Invoke-WPFFeatureInstall"
   },
   "WPFPanelAutologin": {
     "Content": "AutoLogon - Run",
@@ -140,8 +129,7 @@
     "panel": "1",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFPanelAutologin",
-    "link": "https://winutil.christitus.com/code-reference/features/fixes/autologin"
+    "function": "Invoke-WPFPanelAutologin"
   },
   "WPFFixesUpdate": {
     "Content": "Windows Update - Reset",
@@ -149,8 +137,7 @@
     "panel": "1",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFFixesUpdate",
-    "link": "https://winutil.christitus.com/code-reference/features/fixes/update"
+    "function": "Invoke-WPFFixesUpdate"
   },
   "WPFFixesNetwork": {
     "Content": "Network - Reset",
@@ -158,8 +145,7 @@
     "panel": "1",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFFixesNetwork",
-    "link": "https://winutil.christitus.com/code-reference/features/fixes/network"
+    "function": "Invoke-WPFFixesNetwork"
   },
   "WPFPanelDISM": {
     "Content": "System Corruption Scan - Run",
@@ -167,8 +153,7 @@
     "panel": "1",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFSystemRepair",
-    "link": "https://winutil.christitus.com/code-reference/features/fixes/dism"
+    "function": "Invoke-WPFSystemRepair"
   },
   "WPFFixesWinget": {
     "Content": "WinGet - Reinstall",
@@ -176,8 +161,7 @@
     "panel": "1",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFFixesWinget",
-    "link": "https://winutil.christitus.com/code-reference/features/fixes/winget"
+    "function": "Invoke-WPFFixesWinget"
   },
   "WPFPanelComputer": {
     "Content": "Computer Management",
@@ -187,8 +171,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "compmgmt.msc"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/computer"
+    ]
   },
   "WPFPanelControl": {
     "Content": "Control Panel",
@@ -198,8 +181,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "control"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/control"
+    ]
   },
   "WPFPanelMouse": {
     "Content": "Mouse Properties",
@@ -209,8 +191,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "main.cpl"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/mouse"
+    ]
   },
   "WPFPanelNetwork": {
     "Content": "Network Connections",
@@ -220,8 +201,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "ncpa.cpl"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/network"
+    ]
   },
   "WPFPanelPower": {
     "Content": "Power Panel",
@@ -231,8 +211,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "powercfg.cpl"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/power"
+    ]
   },
   "WPFPanelPrinter": {
     "Content": "Printer Panel",
@@ -242,8 +221,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "Start-Process 'shell:::{A8A91A66-3A7D-4424-8D24-04E180695C7A}'"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/printer"
+    ]
   },
   "WPFPanelPrograms": {
     "Content": "Programs and Features",
@@ -253,8 +231,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "appwiz.cpl"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/programs"
+    ]
   },
   "WPFPanelRegion": {
     "Content": "Region",
@@ -264,8 +241,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "intl.cpl"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/region"
+    ]
   },
   "WPFPanelSecurity": {
     "Content": "Security and Maintenance",
@@ -275,8 +251,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "wscui.cpl"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/security"
+    ]
   },
   "WPFPanelSound": {
     "Content": "Sound Settings",
@@ -286,8 +261,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "mmsys.cpl"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/sound"
+    ]
   },
   "WPFPanelSystem": {
     "Content": "System Properties",
@@ -297,8 +271,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "sysdm.cpl"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/system"
+    ]
   },
   "WPFPanelTimedate": {
     "Content": "Time and Date",
@@ -308,8 +281,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "timedate.cpl"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/timedate"
+    ]
   },
   "WPFPanelFirewall": {
     "Content": "Windows Defender Firewall",
@@ -319,8 +291,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "firewall.cpl"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/firewall"
+    ]
   },
   "WPFPanelRestore": {
     "Content": "Windows Restore",
@@ -330,8 +301,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "rstrui.exe"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/restore"
+    ]
   },
   "WPFWinUtilInstallPSProfile": {
     "Content": "CTT PowerShell Profile - Install",
@@ -339,8 +309,7 @@
     "panel": "2",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WinUtilInstallPSProfile",
-    "link": "https://winutil.christitus.com/code-reference/features/powershell-profile-powershell-7--only/installpsprofile"
+    "function": "Invoke-WinUtilInstallPSProfile"
   },
   "WPFWinUtilUninstallPSProfile": {
     "Content": "CTT PowerShell Profile - Remove",
@@ -348,8 +317,7 @@
     "panel": "2",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WinUtilUninstallPSProfile",
-    "link": "https://winutil.christitus.com/code-reference/features/powershell-profile-powershell-7--only/uninstallpsprofile"
+    "function": "Invoke-WinUtilUninstallPSProfile"
   },
   "WPFWinUtilSSHServer": {
     "Content": "OpenSSH Server - Enable",
@@ -357,8 +325,7 @@
     "panel": "2",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFSSHServer",
-    "link": "https://winutil.christitus.com/code-reference/features/remote-access/sshserver"
+    "function": "Invoke-WPFSSHServer"
   },
   "WPFDriverBackup": {
     "Content": "Drivers - Back Up",
@@ -367,8 +334,7 @@
     "panel": "1",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFDriverBackup",
-    "link": "https://winutil.christitus.com/code-reference/features/backup-and-restore/driverbackup"
+    "function": "Invoke-WPFDriverBackup"
   },
   "WPFDriverRestore": {
     "Content": "Drivers - Restore",
@@ -377,8 +343,7 @@
     "panel": "1",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFDriverRestore",
-    "link": "https://winutil.christitus.com/code-reference/features/backup-and-restore/driverrestore"
+    "function": "Invoke-WPFDriverRestore"
   },
   "WPFCaptureProfile": {
     "Content": "PC Profile - Save This PC",
@@ -387,8 +352,7 @@
     "panel": "1",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFCaptureProfile",
-    "link": "https://winutil.christitus.com/code-reference/features/backup-and-restore/captureprofile"
+    "function": "Invoke-WPFCaptureProfile"
   },
   "WPFPanelImportProfile": {
     "Content": "PC Profile - Open",
@@ -399,8 +363,7 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "Invoke-WPFImpex -type import"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/backup-and-restore/importprofile"
+    ]
   },
   "WPFDiskHealth": {
     "Content": "Disk Health - Check",
@@ -409,8 +372,7 @@
     "panel": "2",
     "Type": "Button",
     "ButtonWidth": "300",
-    "function": "Invoke-WPFDiskHealth",
-    "link": "https://winutil.christitus.com/code-reference/features/pc-health/diskhealth"
+    "function": "Invoke-WPFDiskHealth"
   },
   "WPFPanelStartup": {
     "Content": "Startup Apps",
@@ -421,7 +383,6 @@
     "ButtonWidth": "300",
     "InvokeScript": [
       "Start-Process ms-settings:startupapps"
-    ],
-    "link": "https://winutil.christitus.com/code-reference/features/pc-health/startup"
+    ]
   }
 }

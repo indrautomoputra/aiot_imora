@@ -21,7 +21,7 @@ function Write-WinUtilErrorRecord {
         [Parameter(Mandatory)]
         $ErrorRecord,
 
-        [string]$Component = "WinUtil",
+        [string]$Component = "AIOT IMORA",
 
         [string]$Context,
 

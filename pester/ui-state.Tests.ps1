@@ -385,7 +385,7 @@ Describe "Invoke-WPFImpex import selection state" {
         Should -Invoke -CommandName Reset-WPFCheckBoxes -Times 1 -Exactly
         Should -Invoke -CommandName Write-WinUtilLog -Times 1 -Exactly -ParameterFilter {
             $Component -eq "Impex" -and
-            $Message -eq "Detected legacy WinUtil config structure; flattening import object."
+            $Message -eq "Detected legacy config structure; flattening import object."
         }
         Should -Invoke -CommandName Show-WinUtilMessage -Times 0 -Exactly
         Should -Invoke -CommandName Write-Error -Times 0 -Exactly

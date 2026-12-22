@@ -56,7 +56,7 @@ BeforeAll {
 Describe 'Microsoft Store search results tweak' {
     BeforeEach {
         $script:testStatePath = 'TestRegistry:\' + [guid]::NewGuid().ToString('N')
-        $script:statePath = 'HKCU:\Software\WinUtil\StoreSearch'
+        $script:statePath = 'HKCU:\Software\AIOT-IMORA\StoreSearch'
         # Pester 6 requires explicit fallbacks for calls outside the registry shim.
         Mock Test-Path { & $script:storeSearchCommands['Test-Path'] @PesterBoundParameters }
         Mock Get-Item { & $script:storeSearchCommands['Get-Item'] @PesterBoundParameters }

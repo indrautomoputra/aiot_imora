@@ -26,7 +26,7 @@ Describe 'First-logon restart coordination' {
     BeforeEach {
         $script:savedLocalAppData = $env:LOCALAPPDATA
         $env:LOCALAPPDATA = Join-Path $TestDrive ('profile[1]-' + [guid]::NewGuid())
-        $script:completionPath = Join-Path $env:LOCALAPPDATA 'WinUtil/UserOnce.complete'
+        $script:completionPath = Join-Path $env:LOCALAPPDATA 'AIOT-IMORA/UserOnce.complete'
         $script:now = [datetime]'2026-01-01T00:00:00'
         $script:sleeps = 0
         $script:messages = [System.Collections.Generic.List[string]]::new()

@@ -6,7 +6,7 @@ function Write-WinUtilLog {
         [ValidateSet("INFO", "WARN", "ERROR", "DEBUG")]
         [string]$Level = "INFO",
 
-        [string]$Component = "WinUtil",
+        [string]$Component = "AIOT IMORA",
 
         # Continuation of an error already counted, such as a stack frame
         [switch]$Detail,
@@ -45,9 +45,9 @@ function Write-WinUtilLog {
             }
         }
     } catch [System.IO.IOException] {
-        Write-Verbose "Unable to write WinUtil log entry: $($_.Exception.Message)"
+        Write-Verbose "Unable to write AIOT IMORA log entry: $($_.Exception.Message)"
     } catch {
-        Write-Warning "Unable to write WinUtil log entry: $($_.Exception.Message)"
+        Write-Warning "Unable to write AIOT IMORA log entry: $($_.Exception.Message)"
     }
 
     if (-not $FileOnly) {
@@ -64,7 +64,7 @@ function Get-WinUtilLogWriter {
         }
         if ($null -eq $script:WinUtilLogState) {
             $script:WinUtilLogState = [hashtable]::Synchronized(@{
-                winutildir = Join-Path $env:LocalAppData "winutil"
+                winutildir = Join-Path $env:LocalAppData "aiot-imora"
             })
         }
         $state = $script:WinUtilLogState
@@ -81,7 +81,7 @@ function Get-WinUtilLogWriter {
             if ([string]::IsNullOrWhiteSpace($state.winutildir)) {
                 return $null
             }
-            $state.logPath = Join-Path (Join-Path $state.winutildir "logs") "winutil_$(Get-Date -Format "yyyy-MM-dd_HH-mm-ss").log"
+            $state.logPath = Join-Path (Join-Path $state.winutildir "logs") "aiot-imora_$(Get-Date -Format "yyyy-MM-dd_HH-mm-ss").log"
         }
 
         if ($null -ne $state.LogWriter -and $state.LogWriterPath -eq $state.logPath) {
@@ -167,7 +167,7 @@ function Write-WinUtilStreamRecord {
         [Parameter(Mandatory)]
         $Record,
 
-        [string]$Component = "WinUtil",
+        [string]$Component = "AIOT IMORA",
 
         [switch]$Shown
     )
@@ -197,7 +197,7 @@ function Receive-WinUtilStreamOutput {
         [Parameter(Mandatory)]
         $PowerShell,
 
-        [string]$Component = "WinUtil"
+        [string]$Component = "AIOT IMORA"
     )
 
     try {

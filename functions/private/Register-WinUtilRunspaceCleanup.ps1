@@ -71,7 +71,7 @@ public static class WinUtilRunspaceCleanupV3
                     Cleanup(state, false);
                 });
                 thread.IsBackground = true;
-                thread.Name = "WinUtil runspace cleanup fallback";
+                thread.Name = "AIOT IMORA runspace cleanup fallback";
                 thread.Start();
                 return true;
             }
