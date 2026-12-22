@@ -1,0 +1,38 @@
+﻿---
+title: "Temporary Files - Remove"
+description: "Erases TEMP Folders."
+editUrl: false
+tableOfContents: false
+---
+
+:::note
+This page is generated from [`config/tweaks.json`](https://github.com/indrautomoputra/aiot_imora/blob/main/config/tweaks.json). Do not edit this page directly.
+:::
+
+```json title="config/tweaks.json"
+  "WPFTweaksDeleteTempFiles": {
+    "Content": "Temporary Files - Remove",
+    "Description": "Erases TEMP Folders.",
+    "category": "Essential Tweaks",
+    "panel": "1",
+    "InvokeScript": [
+      "
+      # A temp folder always holds files something has open, including this run's own, and
+      # the job layer counts a logged error as a failed step. Preserve PowerShell 7's
+      # Windows PowerShell compatibility proxy modules (remoteIpMoProxy_*) so subsequent
+      # tweaks calling Get-AppxPackage continue to work in the same session.
+      $TempDirs = @($Env:Temp)
+      if (-not [string]::IsNullOrWhiteSpace($Env:SystemRoot)) {
+          $TempDirs += Join-Path $Env:SystemRoot 'Temp'
+      }
+      foreach ($TempDir in $TempDirs) {
+          if (-not [string]::IsNullOrWhiteSpace($TempDir) -and (Test-Path -LiteralPath $TempDir -PathType Container -ErrorAction SilentlyContinue)) {
+              Get-ChildItem -LiteralPath $TempDir -Force -ErrorAction SilentlyContinue |
+                  Where-Object Name -notlike 'remoteIpMoProxy_*' |
+                  Remove-Item -Recurse -Force -ErrorAction SilentlyContinue
+          }
+      }
+      "
+    ],
+  }
+```

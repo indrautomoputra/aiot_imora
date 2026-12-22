@@ -1,0 +1,497 @@
+{
+  "categories": {
+    "Essential Tweaks": "Tweak dasar",
+    "z__Advanced Tweaks - CAUTION": "Tweak lanjutan - HATI-HATI",
+    "Customize Preferences": "Preferensi Windows",
+    "Performance Plans - NOT FOR LAPTOPS": "Mode performa - BUKAN UNTUK LAPTOP",
+    "Features": "Fitur Windows",
+    "Fixes": "Perbaikan",
+    "Legacy Windows Panels": "Panel Windows lama",
+    "Powershell Profile Powershell 7+ Only": "Profil PowerShell (khusus PowerShell 7+)",
+    "Remote Access": "Akses jarak jauh",
+    "Backup and Restore": "Backup dan pemulihan",
+    "PC Health": "Kesehatan PC",
+    "____Actions": "Tindakan",
+    "__Package Manager": "Sumber aplikasi",
+    "__Selection": "Pilihan",
+    "Utilities": "Utilitas",
+    "Document": "Dokumen",
+    "Pro Tools": "Alat Pro",
+    "Multimedia Tools": "Multimedia",
+    "Microsoft Tools": "Alat Microsoft",
+    "Games": "Game",
+    "Browsers": "Browser",
+    "Development": "Pemrograman",
+    "Communications": "Komunikasi",
+    "Selfhosted Tools": "Server Pribadi",
+    "Utilities & Productivity": "Utilitas dan produktivitas",
+    "Microsoft Apps": "Aplikasi Microsoft",
+    "Microsoft Ecosystem": "Perangkat dan ponsel",
+    "Bing & Web Services": "Bing dan layanan web",
+    "Developer Tools": "Alat pemrograman",
+    "Xbox & Gaming": "Xbox dan game"
+  },
+  "entries": {
+    "WPFTweaksActivity": {
+      "Content": "Matikan riwayat aktivitas",
+      "Description": "Windows berhenti mencatat dan mengunggah aktivitas Anda. Riwayat clipboard tetap berfungsi."
+    },
+    "WPFTweaksHiber": {
+      "Content": "Matikan hibernasi",
+      "Description": "Menghapus file hibernasi untuk menghemat ruang disk. Jangan dipakai di laptop yang mengandalkan hibernasi."
+    },
+    "WPFTweaksWidget": {
+      "Content": "Hapus widget",
+      "Description": "Menghapus widget dari taskbar."
+    },
+    "WPFTweaksRevertStartMenu": {
+      "Content": "Pakai tampilan Start Menu lama",
+      "Description": "Mengembalikan Start Menu sebelum versi baru di 25H2. Tidak berfungsi di versi Windows yang lebih baru."
+    },
+    "WPFTweaksDisableStoreSearch": {
+      "Content": "Matikan saran Microsoft Store di pencarian",
+      "Description": "Memblokir katalog pencarian Store. Bisa memengaruhi fungsi Store lainnya. Undo mengembalikan izin yang disimpan AIOT IMORA."
+    },
+    "WPFTweaksLocation": {
+      "Content": "Matikan pelacakan lokasi",
+      "Description": "Aplikasi dan Windows tidak bisa membaca lokasi Anda."
+    },
+    "WPFTweaksServices": {
+      "Content": "Atur service ke Manual",
+      "Description": "Sebagian service Windows hanya berjalan saat dibutuhkan."
+    },
+    "WPFTweaksSvcHostSplitting": {
+      "Content": "Matikan pemisahan svchost.exe",
+      "Description": "Mengurangi jumlah proses svchost.exe dan sedikit menghemat memori. Untuk PC dengan RAM 12 GB atau kurang. Bisa mengganggu service Xbox. Perlu restart."
+    },
+    "WPFTweaksBraveDebloat": {
+      "Content": "Rapikan Brave",
+      "Description": "Mematikan Brave Rewards, Leo AI, Crypto Wallet, dan VPN."
+    },
+    "WPFTweaksDisableWarningForUnsignedRdp": {
+      "Content": "Matikan peringatan file RDP tanpa tanda tangan",
+      "Description": "Menghilangkan peringatan saat membuka file RDP yang tidak ditandatangani. Berisiko jika file berasal dari sumber tidak dikenal."
+    },
+    "WPFTweaksEdgeDebloat": {
+      "Content": "Rapikan Microsoft Edge",
+      "Description": "Mematikan telemetri, popup, dan gangguan lain di Edge."
+    },
+    "WPFTweaksConsumerFeatures": {
+      "Content": "Matikan aplikasi promosi",
+      "Description": "Mencegah Windows memasang aplikasi promosi dan mengurangi saran dari Microsoft Store."
+    },
+    "WPFTweaksTelemetry": {
+      "Content": "Matikan telemetri",
+      "Description": "Mengurangi data penggunaan yang dikirim ke Microsoft."
+    },
+    "WPFTweaksDeliveryOptimization": {
+      "Content": "Matikan berbagi update ke PC lain",
+      "Description": "Internet Anda tidak dipakai untuk mengirim update ke PC lain."
+    },
+    "WPFTweaksRemoveEdge": {
+      "Content": "Hapus Microsoft Edge",
+      "Description": "Mencopot Edge dari sistem lewat uninstaller resminya. Pastikan browser lain sudah terpasang."
+    },
+    "WPFTweaksDisableBitLocker": {
+      "Content": "Matikan BitLocker (hati-hati)",
+      "Description": "Mematikan enkripsi disk. Jika PC hilang atau dicuri, data di dalamnya bisa dibaca orang lain."
+    },
+    "WPFTweaksUTC": {
+      "Content": "Atur jam ke UTC",
+      "Description": "Memperbaiki jam yang berubah saat dual boot dengan Linux."
+    },
+    "WPFTweaksRemoveOneDrive": {
+      "Content": "Hapus OneDrive",
+      "Description": "Mencopot OneDrive tanpa menghapus file pengguna."
+    },
+    "WPFTweaksRemoveHomeAndGallery": {
+      "Content": "Hapus Home dan Gallery di File Explorer",
+      "Description": "File Explorer langsung membuka This PC."
+    },
+    "WPFTweaksDisplay": {
+      "Content": "Efek visual untuk performa terbaik",
+      "Description": "Mengurangi animasi dan efek tampilan Windows."
+    },
+    "WPFTweaksReservedStorage": {
+      "Content": "Matikan Reserved Storage",
+      "Description": "Membebaskan sekitar 7-10 GB yang dicadangkan untuk update. Hanya untuk disk kecil. Nyalakan lagi sebelum update besar."
+    },
+    "WPFTweaksRestorePoint": {
+      "Content": "Buat restore point",
+      "Description": "Membuat titik pemulihan sebelum perubahan dijalankan. Disarankan selalu dicentang."
+    },
+    "WPFTweaksEndTaskOnTaskbar": {
+      "Content": "Tambahkan End Task di taskbar",
+      "Description": "Aplikasi bisa ditutup paksa lewat klik kanan di taskbar."
+    },
+    "WPFTweaksStorage": {
+      "Content": "Matikan Storage Sense",
+      "Description": "Windows berhenti menghapus file sementara secara otomatis."
+    },
+    "WPFTweaksWindowsAI": {
+      "Content": "Matikan dan hapus Windows AI",
+      "Description": "Menghapus fitur dan paket AI bawaan Windows, termasuk Copilot."
+    },
+    "WPFTweaksWPBT": {
+      "Content": "Matikan WPBT",
+      "Description": "Mencegah produsen PC menjalankan atau memasang program lewat firmware saat Windows menyala."
+    },
+    "WPFTweaksPreventDeviceMetadataFromNetwork": {
+      "Content": "Cegah aplikasi pendamping perangkat",
+      "Description": "Software tambahan tidak terpasang otomatis saat perangkat dicolokkan."
+    },
+    "WPFTweaksRazerBlock": {
+      "Content": "Blokir pemasangan otomatis Razer",
+      "Description": "Memblokir semua pemasangan software Razer. Perangkatnya tetap berfungsi."
+    },
+    "WPFTweaksLogiBlock": {
+      "Content": "Blokir pemasangan otomatis Logitech",
+      "Description": "Memblokir Logi Download Assistant yang dipasang ulang oleh Windows Update. Perangkatnya tetap berfungsi."
+    },
+    "WPFTweaksDisableNotifications": {
+      "Content": "Matikan notifikasi dan kalender",
+      "Description": "Mematikan semua notifikasi, termasuk kalender di taskbar."
+    },
+    "WPFTweaksBlockAdobeNet": {
+      "Content": "Blokir server Adobe",
+      "Description": "Memblokir koneksi ke server aktivasi dan telemetri Adobe. Bisa mengganggu aplikasi Adobe berlisensi."
+    },
+    "WPFTweaksRightClickMenu": {
+      "Content": "Pakai menu klik kanan lama",
+      "Description": "Mengembalikan menu klik kanan klasik. Hasilnya bisa berbeda di tiap versi Windows."
+    },
+    "WPFTweaksDiskCleanup": {
+      "Content": "Jalankan Disk Cleanup",
+      "Description": "Membersihkan drive C: dan menghapus sisa update Windows lama. Tidak bisa di-undo."
+    },
+    "WPFTweaksDeleteTempFiles": {
+      "Content": "Hapus file sementara",
+      "Description": "Mengosongkan folder TEMP. Tidak bisa di-undo."
+    },
+    "WPFTweaksIPv46": {
+      "Content": "Utamakan IPv4",
+      "Description": "Bisa membantu di jaringan yang tidak memakai IPv6."
+    },
+    "WPFTweaksTeredo": {
+      "Content": "Matikan Teredo",
+      "Description": "Mematikan tunnel IPv6 Teredo. Bisa menimbulkan masalah di sebagian game."
+    },
+    "WPFTweaksDisableSearchIndexing": {
+      "Content": "Matikan indeks pencarian Windows",
+      "Description": "Mengurangi aktivitas disk, terutama di HDD. Pencarian file di Explorer dan Start Menu menjadi jauh lebih lambat."
+    },
+    "WPFTweaksDisableIPv6": {
+      "Content": "Matikan IPv6",
+      "Description": "Mematikan IPv6 di semua jaringan."
+    },
+    "WPFTweaksDisableBGapps": {
+      "Content": "Matikan aplikasi latar belakang",
+      "Description": "Aplikasi Microsoft Store tidak berjalan di latar belakang."
+    },
+    "WPFTweaksDisableExplorerAutoDiscovery": {
+      "Content": "Matikan tebakan jenis folder",
+      "Description": "File Explorer tidak lagi menebak jenis folder sehingga lebih cepat. Pengelompokan file ikut mati."
+    },
+    "WPFToggleDetailedBSoD": {
+      "Content": "Detail di layar biru",
+      "Description": "Menampilkan informasi lebih lengkap saat terjadi blue screen."
+    },
+    "WPFToggleBatteryPercentage": {
+      "Content": "Persentase baterai",
+      "Description": "Menampilkan angka persentase di sebelah ikon baterai."
+    },
+    "WPFToggleDarkMode": {
+      "Content": "Mode gelap",
+      "Description": "Memakai tema gelap untuk Windows dan aplikasi."
+    },
+    "WPFToggleShowExt": {
+      "Content": "Tampilkan ekstensi file",
+      "Description": "Menampilkan akhiran file seperti .exe dan .png."
+    },
+    "WPFToggleHiddenFiles": {
+      "Content": "Tampilkan file tersembunyi",
+      "Description": "Menampilkan file tersembunyi di File Explorer."
+    },
+    "WPFToggleVerboseLogon": {
+      "Content": "Pesan detail saat menyala",
+      "Description": "Menampilkan pesan rinci saat Windows menyala dan mati."
+    },
+    "WPFToggleNewOutlook": {
+      "Content": "Pakai Outlook baru",
+      "Description": "Memakai versi baru Microsoft Outlook."
+    },
+    "WPFToggleScrollbars": {
+      "Content": "Scrollbar selalu tampil",
+      "Description": "Jika mati, Windows menyembunyikan scrollbar saat tidak dipakai."
+    },
+    "WPFMultiplaneOverlay": {
+      "Content": "Multiplane Overlay",
+      "Description": "Bisa menimbulkan masalah tampilan di sebagian kartu grafis. Perubahan langsung diterapkan."
+    },
+    "WPFToggleMouseAcceleration": {
+      "Content": "Akselerasi mouse",
+      "Description": "Gerakan kursor dipengaruhi kecepatan gerakan mouse."
+    },
+    "WPFToggleNumLock": {
+      "Content": "Num Lock saat menyala",
+      "Description": "Mengatur Num Lock aktif saat PC menyala."
+    },
+    "WPFToggleWindowSnapping": {
+      "Content": "Snap jendela",
+      "Description": "Jendela menempel ke tepi layar saat digeser."
+    },
+    "WPFToggleStandbyFix": {
+      "Content": "Jaringan aktif saat tidur (S0)",
+      "Description": "Mengatur apakah jaringan tetap tersambung saat laptop dalam mode tidur S0."
+    },
+    "WPFToggleS3Sleep": {
+      "Content": "Mode tidur S3",
+      "Description": "Memakai mode tidur S3 sebagai pengganti Modern Standby."
+    },
+    "WPFToggleHideSettingsHome": {
+      "Content": "Halaman Home di Settings",
+      "Description": "Mengatur halaman Home di aplikasi Settings."
+    },
+    "WPFToggleBingSearch": {
+      "Content": "Bing di Start Menu",
+      "Description": "Menampilkan hasil web Bing di pencarian Windows."
+    },
+    "WPFToggleLoginBlur": {
+      "Content": "Efek blur di layar login",
+      "Description": "Mengatur efek blur pada latar layar login."
+    },
+    "WPFToggleDisableLockscreen": {
+      "Content": "Lewati layar kunci",
+      "Description": "Langsung menuju layar login saat PC menyala atau bangun."
+    },
+    "WPFToggleStartMenuRecommendations": {
+      "Content": "Rekomendasi di Start Menu",
+      "Description": "Mengatur bagian rekomendasi. Mematikannya juga mematikan Windows Spotlight di layar kunci."
+    },
+    "WPFToggleStickyKeys": {
+      "Content": "Sticky Keys",
+      "Description": "Fitur yang aktif saat tombol Shift ditekan berulang kali."
+    },
+    "WPFToggleTaskbarAlignment": {
+      "Content": "Ikon taskbar di tengah",
+      "Description": "Jika mati, ikon taskbar berada di kiri."
+    },
+    "WPFToggleTaskbarSearch": {
+      "Content": "Tombol pencarian di taskbar",
+      "Description": "Menampilkan tombol pencarian di taskbar."
+    },
+    "WPFToggleTaskView": {
+      "Content": "Tombol Task View di taskbar",
+      "Description": "Menampilkan tombol Task View di taskbar."
+    },
+    "WPFToggleGameMode": {
+      "Content": "Mode Game",
+      "Description": "Windows mengutamakan sumber daya untuk game."
+    },
+    "WPFToggleLongPaths": {
+      "Content": "Dukungan path panjang",
+      "Description": "Mengizinkan path file lebih dari 260 karakter."
+    },
+    "WPFOOSUbutton": {
+      "Content": "Buka O&O ShutUp10++",
+      "Description": "Mengunduh (sekitar 82 MB) dari oo-software.com lalu menjalankannya. Tidak ada yang dipasang."
+    },
+    "WPFchangedns": {
+      "Content": "DNS:",
+      "Description": "Mengganti server DNS untuk semua jaringan."
+    },
+    "WPFAddUltPerf": {
+      "Content": "Nyalakan Ultimate Performance",
+      "Description": "Performa maksimal dengan konsumsi daya lebih besar."
+    },
+    "WPFRemoveUltPerf": {
+      "Content": "Matikan Ultimate Performance",
+      "Description": "Kembali ke mode daya biasa."
+    },
+    "WPFFeaturesdotnet": {
+      "Content": ".NET Framework (2, 3, 4)",
+      "Description": "Dibutuhkan oleh sebagian aplikasi lama."
+    },
+    "WPFFixesNTPPool": {
+      "Content": "Perbaiki sinkronisasi jam",
+      "Description": "Memakai pool.ntp.org sebagai server waktu."
+    },
+    "WPFFeatureshyperv": {
+      "Content": "Hyper-V",
+      "Description": "Menjalankan mesin virtual di Windows."
+    },
+    "WPFFeatureslegacymedia": {
+      "Content": "Media lama (WMP, DirectPlay)",
+      "Description": "Dibutuhkan oleh sebagian program dan game lama."
+    },
+    "WPFFeaturewsl": {
+      "Content": "Linux di Windows (WSL)",
+      "Description": "Menjalankan program Linux tanpa dual boot."
+    },
+    "WPFFeaturenfs": {
+      "Content": "Network File System (NFS)",
+      "Description": "Mengakses file di server NFS lewat jaringan."
+    },
+    "WPFFeatureRegBackup": {
+      "Content": "Backup registry harian (00.30)",
+      "Description": "Membuat cadangan registry setiap hari."
+    },
+    "WPFFeatureEnableLegacyRecovery": {
+      "Content": "Nyalakan menu pemulihan F8",
+      "Description": "Menampilkan opsi boot lanjutan saat F8 ditekan."
+    },
+    "WPFFeatureDisableLegacyRecovery": {
+      "Content": "Matikan menu pemulihan F8",
+      "Description": "Menghilangkan opsi boot lanjutan F8."
+    },
+    "WPFFeaturesSandbox": {
+      "Content": "Windows Sandbox",
+      "Description": "Ruang terisolasi untuk mencoba aplikasi dengan aman."
+    },
+    "WPFFeatureInstall": {
+      "Content": "Pasang fitur yang dipilih",
+      "Description": "Memasang fitur Windows yang dicentang di atas."
+    },
+    "WPFPanelAutologin": {
+      "Content": "Atur login otomatis",
+      "Description": "Windows masuk tanpa meminta password. Siapa pun yang menyalakan PC bisa masuk."
+    },
+    "WPFFixesUpdate": {
+      "Content": "Reset Windows Update",
+      "Description": "Untuk update yang macet atau gagal."
+    },
+    "WPFFixesNetwork": {
+      "Content": "Reset jaringan",
+      "Description": "Untuk masalah koneksi. Perlu restart."
+    },
+    "WPFPanelDISM": {
+      "Content": "Periksa dan perbaiki file sistem",
+      "Description": "Menjalankan CHKDSK, DISM, dan SFC. Bisa memakan waktu lama."
+    },
+    "WPFFixesWinget": {
+      "Content": "Pasang ulang WinGet",
+      "Description": "Untuk instalasi aplikasi yang selalu gagal."
+    },
+    "WPFPanelComputer": {
+      "Content": "Computer Management"
+    },
+    "WPFPanelControl": {
+      "Content": "Control Panel"
+    },
+    "WPFPanelMouse": {
+      "Content": "Pengaturan mouse"
+    },
+    "WPFPanelNetwork": {
+      "Content": "Koneksi jaringan"
+    },
+    "WPFPanelPower": {
+      "Content": "Opsi daya"
+    },
+    "WPFPanelPrinter": {
+      "Content": "Printer"
+    },
+    "WPFPanelPrograms": {
+      "Content": "Program dan fitur"
+    },
+    "WPFPanelRegion": {
+      "Content": "Wilayah dan format"
+    },
+    "WPFPanelSecurity": {
+      "Content": "Keamanan dan pemeliharaan"
+    },
+    "WPFPanelSound": {
+      "Content": "Pengaturan suara"
+    },
+    "WPFPanelSystem": {
+      "Content": "Properti sistem"
+    },
+    "WPFPanelTimedate": {
+      "Content": "Tanggal dan waktu"
+    },
+    "WPFPanelFirewall": {
+      "Content": "Windows Defender Firewall"
+    },
+    "WPFPanelRestore": {
+      "Content": "System Restore"
+    },
+    "WPFWinUtilInstallPSProfile": {
+      "Content": "Pasang profil PowerShell CTT",
+      "Description": "Tampilan dan perintah tambahan dari Chris Titus Tech."
+    },
+    "WPFWinUtilUninstallPSProfile": {
+      "Content": "Hapus profil PowerShell CTT"
+    },
+    "WPFWinUtilSSHServer": {
+      "Content": "Nyalakan OpenSSH Server",
+      "Description": "PC ini bisa diakses dari jauh lewat SSH."
+    },
+    "WPFDriverBackup": {
+      "Content": "Driver: buat backup",
+      "Description": "Menyimpan semua driver ke folder, misalnya sebelum instal ulang Windows."
+    },
+    "WPFDriverRestore": {
+      "Content": "Driver: pulihkan",
+      "Description": "Memasang driver dari folder backup. Bisa tanpa internet."
+    },
+    "WPFCaptureProfile": {
+      "Content": "Profil PC: simpan",
+      "Description": "Menyimpan daftar aplikasi dan setelan PC ini ke file."
+    },
+    "WPFPanelImportProfile": {
+      "Content": "Profil PC: buka",
+      "Description": "Aplikasi dan tweak akan dicentang. Preferensi Windows langsung diterapkan."
+    },
+    "WPFDiskHealth": {
+      "Content": "Periksa kesehatan disk",
+      "Description": "Menampilkan status, keausan, suhu, jam pakai, dan error."
+    },
+    "WPFPanelStartup": {
+      "Content": "Atur aplikasi startup",
+      "Description": "Membuka halaman startup di Windows Settings."
+    },
+    "WPFInstall": {
+      "Content": "Install / Update",
+      "Description": "Memasang atau memperbarui aplikasi yang dipilih"
+    },
+    "WPFUninstall": {
+      "Content": "Uninstall",
+      "Description": "Menghapus aplikasi yang dipilih"
+    },
+    "WPFInstallUpgrade": {
+      "Content": "Perbarui semua aplikasi",
+      "Description": "Memperbarui semua aplikasi ke versi terbaru"
+    },
+    "WingetRadioButton": {
+      "Content": "WinGet",
+      "Description": "Memakai WinGet (disarankan)"
+    },
+    "ChocoRadioButton": {
+      "Content": "Chocolatey",
+      "Description": "Memakai Chocolatey"
+    },
+    "WPFCollapseAllCategories": {
+      "Content": "Tutup semua kategori",
+      "Description": "Menutup semua kategori aplikasi"
+    },
+    "WPFExpandAllCategories": {
+      "Content": "Buka semua kategori",
+      "Description": "Membuka semua kategori aplikasi"
+    },
+    "WPFClearInstallSelection": {
+      "Content": "Hapus pilihan",
+      "Description": "Menghapus semua centang aplikasi"
+    },
+    "WPFGetInstalled": {
+      "Content": "Centang yang terpasang",
+      "Description": "Mencentang aplikasi yang sudah terpasang"
+    },
+    "WPFselectedAppsButton": {
+      "Content": "Aplikasi dipilih: 0",
+      "Description": "Menampilkan aplikasi yang dipilih"
+    },
+    "WPFInstallFOSSInfo": {
+      "Content": "Aplikasi gratis dan open source",
+      "Description": "Penjelasan label #FOSS pada aplikasi"
+    }
+  }
+}
