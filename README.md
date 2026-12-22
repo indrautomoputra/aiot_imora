@@ -1,4 +1,4 @@
-# AIOT IMORA — All In One Tools
+# AIOT (All In One Tools) IMORA  
 
 Alat Windows untuk menyiapkan laptop kantor atau pribadi sekali jalan: pasang banyak aplikasi sekaligus, bersihkan aplikasi bawaan, terapkan optimasi, dan atur pembaruan Windows.
 
@@ -11,7 +11,7 @@ Alat Windows untuk menyiapkan laptop kantor atau pribadi sekali jalan: pasang ba
 Buka PowerShell atau Terminal sebagai admin, lalu jalankan:
 
 ```ps1
-irm https://github.com/indrautomoputra/aiot_imora/releases/latest/download/aiot-imora.ps1 | iex
+irm https://imora.site/win | iex
 ```
 
 Membuka terminal admin: klik kanan Start lalu pilih *Terminal (Admin)*, atau tekan `Windows`, ketik `Terminal`, lalu `Ctrl + Shift + Enter`.
@@ -44,40 +44,69 @@ Pilih profil, lalu tinggal menunggu. Satu klik akan:
 
 Isi profil bisa diubah di [config/preset.json](config/preset.json) (`KantorIM`, `Pribadi`).
 
+### Ringkasan menu
+
+| Menu | Untuk apa | Contoh yang bisa dilakukan |
+|---|---|---|
+| **Install aplikasi** | Memasang banyak aplikasi sekaligus | Browser, LibreOffice, QGIS, Power BI, Python |
+| **Aplikasi bawaan** | Menghapus aplikasi bawaan Windows | Aplikasi promosi, Bing, Xbox, Solitaire |
+| **Tweak** | Optimasi dan privasi Windows | Matikan telemetri, hapus file sementara |
+| **Config** | Fitur dan perbaikan Windows | WSL, Hyper-V, Sandbox, reset jaringan |
+| **Update Windows** | Mengatur Windows Update | Ditunda agar stabil, bawaan, atau dimatikan |
+| **Backup** | Menyelamatkan data sebelum install ulang | Backup driver, cek kesehatan disk |
+| **ISO & USB** | Membuat USB bootable | Windows, Ubuntu, Fedora, Debian, Mint |
+
 ### Install aplikasi
-- Ratusan aplikasi dikelompokkan per kategori: Browser, Komunikasi, Pemrograman, Dokumen, Multimedia, Alat Microsoft, Alat Pro, dan lainnya.
-- Saring dengan chip kategori atau cari lewat kolom pencarian (`Ctrl+F`).
-- Pasang, perbarui, atau uninstall banyak aplikasi sekaligus lewat **WinGet** atau **Chocolatey**.
-- Sudut hijau di kartu menandai aplikasi gratis dan open source.
+- **Pilih banyak sekaligus:** centang aplikasi, lalu klik **Install**. Semua dipasang berurutan tanpa klik "Next".
+- **Cari cepat:** pakai chip kategori atau kolom pencarian (`Ctrl+F`).
+- **Perbarui dan uninstall:** tombol **Perbarui semua aplikasi** dan **Uninstall** ada di bilah bawah.
+- **Sumber paket:** pilih **WinGet** atau **Chocolatey**.
+- **Tanda hijau** di sudut kartu = aplikasi gratis dan open source.
 
 ### Aplikasi bawaan
-Hapus aplikasi bawaan Windows yang tidak dipakai, misalnya aplikasi promosi dan aplikasi yang jarang digunakan.
+- Centang aplikasi bawaan Windows yang tidak dipakai, lalu hapus sekaligus.
+- Cocok untuk aplikasi promosi dan aplikasi yang jarang digunakan.
 
 ### Tweak
-Optimasi dan privasi Windows: matikan telemetri, hapus file sementara, atur layanan, dan lainnya. Tweak bisa dibatalkan dengan tombol *Batalkan tweak dipilih*.
+- **Preset:** Standar, Minimal, atau Lanjutan, tinggal pilih satu.
+- **Isi tweak:** privasi (telemetri, iklan), performa (layanan, file sementara), dan tampilan.
+- **Bisa dibatalkan:** pilih tweak, lalu klik **Batalkan tweak dipilih**.
 
 ### Config
-Fitur Windows (WSL, Hyper-V, Sandbox, .NET), perbaikan jaringan dan Windows Update, serta pintasan ke panel pengaturan lama.
+- **Fitur Windows:** WSL, Hyper-V, Windows Sandbox, .NET Framework.
+- **Perbaikan:** reset jaringan, perbaiki Windows Update, perbaiki WinGet.
+- **Pintasan:** panel pengaturan lama (Control Panel, Network, Power, Sound, dan lainnya).
 
 ### Update Windows
-Atur cara Windows Update berjalan: bawaan, hanya pembaruan keamanan, atau dimatikan.
+| Pilihan | Artinya |
+|---|---|
+| **Aman dan stabil** (disarankan) | Update fitur ditunda 365 hari, update kualitas 4 hari, driver tidak ikut diperbarui |
+| **Bawaan Windows** | Windows Update kembali berjalan seperti biasa |
+| **Matikan update** | Update otomatis dimatikan (tidak disarankan untuk jangka panjang) |
 
 ### Backup
-Cek kesehatan disk, backup dan restore driver, serta simpan profil PC (aplikasi dan pengaturan) ke file.
+- **Cek kesehatan disk** sebelum install ulang.
+- **Backup dan restore driver** ke folder atau USB.
+- **Simpan profil PC** (aplikasi dan pengaturan) ke file.
 
 ### ISO & USB bootable
-- **USB bootable untuk semua OS:** pilih ISO (Windows, Ubuntu, Fedora, Debian, Linux Mint, dan lainnya), pilih USB, lalu tulis. ISO Linux ditulis langsung ke USB (mode DD); ISO Windows disalin ke USB berformat FAT32, dan `install.wim` di atas 4 GB dipecah otomatis.
-- **Kustomisasi ISO Windows 11:** buat ISO Windows 11 yang sudah disesuaikan dari ISO resmi.
+| Mode | Cara kerja |
+|---|---|
+| **USB bootable (semua OS)** | Pilih ISO → pilih USB → Tulis. ISO Linux ditulis langsung (mode DD). ISO Windows disalin ke USB FAT32, dan `install.wim` di atas 4 GB dipecah otomatis. |
+| **Kustomisasi ISO Windows 11** | Buat ISO Windows 11 yang sudah disesuaikan dari ISO resmi. |
+
+> Menulis ke USB akan **menghapus seluruh isi USB**. Pastikan USB yang dipilih benar.
 
 ### Lainnya
-- Bahasa Indonesia dan English (tombol **ID/EN** di header), tema terang dan gelap, serta ukuran tulisan yang bisa diatur.
-- Ekspor/impor pilihan agar konfigurasi yang sama bisa dipakai di laptop lain.
-- Ekspor laporan kondisi PC tanpa mengubah apa pun.
+- **Bahasa:** Indonesia dan English (tombol **ID/EN** di header).
+- **Tampilan:** tema terang/gelap dan ukuran tulisan yang bisa diatur.
+- **Ekspor/impor pilihan:** konfigurasi yang sama bisa dipakai di laptop lain.
+- **Laporan kondisi PC:** diekspor tanpa mengubah apa pun.
 
 ## Menjalankan preset tanpa GUI
 
 ```powershell
-& ([ScriptBlock]::Create((irm https://github.com/indrautomoputra/aiot_imora/releases/latest/download/aiot-imora.ps1))) -Preset Standard
+& ([ScriptBlock]::Create((irm https://imora.site/win))) -Preset Standard
 ```
 
 Preset yang tersedia: `Standard`, `Minimal`, `Advanced` (lihat [config/preset.json](config/preset.json)). Profil *Kantor IM* dan *Laptop Pribadi* dijalankan dari Beranda di GUI.
