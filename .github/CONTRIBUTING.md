@@ -2,16 +2,13 @@
 
 ## Testing
 
-* Test the latest changes to WinUtil by running the pre-release and reporting issues you are encountering to help us continually improve WinUtil!
+* Test the latest release of AIOT IMORA and report the issues you run into.
 
-#### **Run the latest pre-release**
+#### **Run the latest release**
 
 ```ps1
 irm https://imora.site/win | iex
 ```
-
-> [!CAUTION]
-> **Keep in mind:** This is a pre-release and should be treated as such. It exists for developers to test the utility and report or fix bugs before they get added to the stable release. Don't use it in production!
 
 ## Issues
 
@@ -26,7 +23,7 @@ irm https://imora.site/win | iex
 > [!IMPORTANT]
 > Do not use a code formatter, make massive amounts of line changes, or make multiple feature changes. EACH FEATURE CHANGE SHOULD BE ITS OWN PULL REQUEST!
 >
-> Do not open a pull request that adds support for other languages to WinUtil for now, until we decide how we want to move forward with language support.
+> Do not open a pull request that adds support for other languages to AIOT IMORA for now, until we decide how we want to move forward with language support.
 
 * When creating pull requests, it is essential to thoroughly document all changes made. This includes, but is not limited to, documenting any additions made to the `tweaks` section and corresponding `undo tweak`, so users are able to remove the newly added tweaks if necessary, and comprehensive documentation is required for all code changes. Document your changes and briefly explain why you made your changes in your Pull Request Description. Failure to adhere to this format may result in the denial of the pull request. Additionally, any code lacking sufficient documentation may also be denied.
 
@@ -66,7 +63,7 @@ graph TD
 > This is a diagram to guide you through the process. It may vary depending on the type of change you're making.
 
 ### Fork the Repo
-* Fork the WinUtil Repository [here](https://github.com/indrautomoputra/aiot_imora) to create a copy that will be available in your repository list.
+* Fork the AIOT IMORA repository [here](https://github.com/indrautomoputra/aiot_imora) to create a copy that will be available in your repository list.
 
 
 ### Clone the Fork
