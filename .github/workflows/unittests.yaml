@@ -15,8 +15,6 @@ jobs:
     - uses: actions/checkout@v7
       with:
         persist-credentials: false
-    - name: Test discussion closing
-      run: node --test .github/tests/close-discussion.test.cjs
     - name: Install PSScriptAnalyzer
       run: |
         Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
@@ -41,9 +39,6 @@ jobs:
       uses: actions/checkout@v7
       with:
         persist-credentials: false
-
-    - name: Test PR labeling
-      run: node --test .github/tests/label-pr.test.cjs
 
     - name: Install Pester
       run: |

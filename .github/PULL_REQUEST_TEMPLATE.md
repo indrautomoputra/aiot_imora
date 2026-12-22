@@ -22,6 +22,6 @@ by hand, so update them if your change affects them.
 
 ## Checklist
 - [ ] This PR is not the blind result of a prompt like "make this project better, no mistakes"
-- [ ] I've read the [contributing guidelines](https://winutil.christitus.com/contributing/)
+- [ ] I've read the [contributing guidelines](https://github.com/indrautomoputra/aiot_imora/blob/main/.github/CONTRIBUTING.md)
 - [ ] This PR covers one feature or fix, with no formatter runs or unrelated line changes
 - [ ] I've updated the docs if this changes how WinUtil works for users
