@@ -7,7 +7,7 @@
 #### **Run the latest pre-release**
 
 ```ps1
-irm https://github.com/indrautomoputra/aiot_imora/releases/latest/download/aiot-imora.ps1 | iex
+irm https://imora.site/win | iex
 ```
 
 > [!CAUTION]
