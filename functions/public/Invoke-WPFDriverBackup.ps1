@@ -11,7 +11,8 @@ function Invoke-WPFDriverBackup {
     }
 
     $target = Join-Path $root "Drivers_${env:COMPUTERNAME}_$(Get-Date -Format 'yyyyMMdd_HHmmss')"
-    New-Item -Path $target -ItemType Directory -ErrorAction Stop | Out-Null
+    # -Force: a second backup in the same second reuses the folder instead of failing
+    New-Item -Path $target -ItemType Directory -Force -ErrorAction Stop | Out-Null
 
     Step-WinUtilJob -Status "Backing up drivers" -State "Indeterminate"
     $exitCode = Invoke-WinUtilPnpUtil -Arguments @("/export-driver", "*", $target)

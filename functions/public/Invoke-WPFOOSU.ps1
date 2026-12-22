@@ -7,7 +7,7 @@ function Invoke-WPFOOSU {
         Write-WinUtilLog -Component "OOSU" -Message "Downloading O&O ShutUp10++."
 
         Save-WinUtilFile -Uri "https://dl5.oo-software.com/files/ooshutup10/OOSU10.exe" -DestinationPath $DownloadPath -ProgressCallback {
-            param($percent, $totalBytes)
+            param($percent, [long]$totalBytes)
 
             # The server may omit Content-Length, in which case only the percentage is known
             $progress = if ($totalBytes -gt 0) {

@@ -1,6 +1,7 @@
 function Get-WinUtilBackupPageKey {
     # feature.json holds these with the rest, but they have a page of their own
-    ($sync.configs.feature.PSObject.Properties | Where-Object { $_.Value.category -in "Backup and Restore", "PC Health" }).Name
+    # ForEach-Object, not .Name: on no match .Name yields $null, which -ExcludeProperty rejects
+    $sync.configs.feature.PSObject.Properties | Where-Object { $_.Value.category -in "Backup and Restore", "PC Health" } | ForEach-Object Name
 }
 
 function Initialize-WinUtilTabContent {
