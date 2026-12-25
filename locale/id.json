@@ -5,6 +5,7 @@
     "Customize Preferences": "Preferensi Windows",
     "Performance Plans - NOT FOR LAPTOPS": "Mode performa - BUKAN UNTUK LAPTOP",
     "Features": "Fitur Windows",
+    "AI Coding Skills": "Skill AI untuk ngoding",
     "Fixes": "Perbaikan",
     "Legacy Windows Panels": "Panel Windows lama",
     "Powershell Profile Powershell 7+ Only": "Profil PowerShell (khusus PowerShell 7+)",
@@ -440,6 +441,30 @@
     "WPFPanelImportProfile": {
       "Content": "Profil PC: buka",
       "Description": "Aplikasi dan tweak akan dicentang. Preferensi Windows langsung diterapkan."
+    },
+    "WPFSkillPonytail": {
+      "Content": "Ponytail",
+      "Description": "AI menulis kode sesedikit mungkin yang tetap benar. Panggil dengan /ponytail."
+    },
+    "WPFSkillUIUXProMax": {
+      "Content": "UI UX Pro Max",
+      "Description": "Panduan desain tampilan web dan aplikasi: gaya, warna, font. Pencariannya butuh Python 3."
+    },
+    "WPFSkillCodebaseMemory": {
+      "Content": "Codebase Memory MCP",
+      "Description": "AI memahami struktur proyek tanpa membaca semua file. Tutup dulu aplikasi AI."
+    },
+    "WPFSkillSuperpowers": {
+      "Content": "Superpowers",
+      "Description": "Alur kerja lengkap untuk AI: rencana, tes, debug, lalu review."
+    },
+    "WPFSkillFrontendDesign": {
+      "Content": "Frontend Design",
+      "Description": "Skill dari Anthropic agar tampilan tidak terlihat generik."
+    },
+    "WPFSkillVercelReact": {
+      "Content": "React dan panduan web",
+      "Description": "Aturan dari Vercel untuk React/Next.js yang cepat dan tampilan yang mudah diakses."
     },
     "WPFDiskHealth": {
       "Content": "Periksa kesehatan disk",

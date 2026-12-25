@@ -85,6 +85,7 @@ Because the final script is concatenated, code cannot rely on runtime module imp
 - `config/applications.json` defines installable applications; each entry includes the fields expected by tests and UI code, such as package manager IDs, category, display content, description, and link.
 - `config/icons/<key>.png` holds one 48x48 icon per application, named after its key in `config/applications.json` (without the `WPFInstall` prefix). `Compile.ps1` embeds the folder as `$sync.configs.icons`, and the Install tab draws the icons without any network access (`Get-WinUtilAppIcon`); an app with no icon file falls back to the online favicon lookup. Add or replace one with `tools/New-WinUtilIcon.ps1`; a Pester test requires an icon of at most 8 KB for every application.
 - `config/tweaks.json` defines Windows tweaks; registry and service changes include original values or original states when applicable so undo workflows can restore user systems.
+- AI coding skills are `config/feature.json` buttons in the `AI Coding Skills` category. Their `InvokeScript` calls `Install-WinUtilAISkill` with a GitHub repository; the `skills` CLI it runs detects the installed AI tools. MCP servers with their own installer, such as codebase-memory-mcp, get their own function.
 - Preset and navigation files reference valid config keys. Renaming a config key requires updating all presets, UI references, and code paths together.
 
 ## Safety Requirements
