@@ -194,7 +194,7 @@
         "content": "ChatGPT Desktop",
         "description": "The official ChatGPT desktop app for Windows, distributed through the Microsoft Store.",
         "link": "https://openai.com/chatgpt/download/",
-        "winget": "msstore:9NT1R1C2HH7J",
+        "winget": "msstore:9PLM9XGG6VKS",
         "foss": false
     },
     "chatterino": {
