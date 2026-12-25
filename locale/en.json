@@ -139,6 +139,13 @@
     "Tulis ke USB": "Write to USB",
     "Progres tampil di bilah bawah jendela.": "Progress is shown at the bottom of the window.",
     "ISO & USB bootable": "ISO & bootable USB",
-    "Buat USB bootable untuk Windows, Linux, dan OS lain.": "Create a bootable USB for Windows, Linux, and other systems."
+    "Buat USB bootable untuk Windows, Linux, dan OS lain.": "Create a bootable USB for Windows, Linux, and other systems.",
+    "Cari": "Search",
+    "Cari skill": "Search skills",
+    "Skill dibuat pihak ketiga dan berjalan dengan izin alat AI Anda. Klik namanya untuk memeriksa isinya sebelum memasang.": "Skills are made by third parties and run with your AI tool's permissions. Click a name to check what it does before installing.",
+    "Memuat...": "Loading...",
+    "Tidak ada skill yang cocok.": "No matching skills.",
+    "skills.sh tidak bisa dibuka. Periksa internet, lalu tekan Cari.": "Could not reach skills.sh. Check your internet, then press Search.",
+    "Sedang dipasang. Progres tampil di jendela utama.": "Installing. Progress is shown in the main window."
   }
 }

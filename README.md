@@ -76,7 +76,7 @@ Isi profil bisa diubah di [config/preset.json](config/preset.json) (`KantorIM`, 
 - **Fitur Windows:** WSL, Hyper-V, Windows Sandbox, .NET Framework.
 - **Perbaikan:** reset jaringan, perbaiki Windows Update, perbaiki WinGet.
 - **Pintasan:** panel pengaturan lama (Control Panel, Network, Power, Sound, dan lainnya).
-- **Skill AI untuk ngoding:** pasang Ponytail, UI UX Pro Max, Codebase Memory MCP, Superpowers, dan lainnya sekali klik. Otomatis terpasang ke Claude Code, Codex, Cursor, dan alat AI lain yang ada di PC. Node.js dan Git ikut dipasang jika belum ada.
+- **Skill AI untuk ngoding:** pasang Ponytail, UI UX Pro Max, Codebase Memory MCP, Superpowers, dan lainnya sekali klik, atau cari di seluruh katalog [skills.sh](https://skills.sh) dan pasang yang dicentang. Otomatis terpasang ke Claude Code, Codex, Cursor, dan alat AI lain yang ada di PC. Node.js dan Git ikut dipasang jika belum ada.
 
 ### Update Windows
 | Pilihan | Artinya |

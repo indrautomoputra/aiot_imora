@@ -442,6 +442,10 @@
       "Content": "Profil PC: buka",
       "Description": "Aplikasi dan tweak akan dicentang. Preferensi Windows langsung diterapkan."
     },
+    "WPFPanelSkillsSh": {
+      "Content": "Cari di skills.sh",
+      "Description": "Cari di seluruh katalog skills.sh, centang yang diinginkan, lalu pasang ke semua alat AI di PC ini."
+    },
     "WPFSkillPonytail": {
       "Content": "Ponytail",
       "Description": "AI menulis kode sesedikit mungkin yang tetap benar. Panggil dengan /ponytail."

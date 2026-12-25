@@ -385,6 +385,17 @@
       "Start-Process ms-settings:startupapps"
     ]
   },
+  "WPFPanelSkillsSh": {
+    "Content": "Search skills.sh - Open",
+    "Description": "Search the whole skills.sh catalogue, tick the ones you want, and install them for every AI tool on this PC.",
+    "category": "AI Coding Skills",
+    "panel": "1",
+    "Type": "Button",
+    "ButtonWidth": "300",
+    "InvokeScript": [
+      "Show-WinUtilSkillBrowser"
+    ]
+  },
   "WPFSkillPonytail": {
     "Content": "Ponytail - Install",
     "Description": "Makes the AI write the smallest change that works. Use it with /ponytail.",
