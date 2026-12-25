@@ -1,126 +1,134 @@
-# AIOT (All In One Tools) IMORA  
+# AIOT IMORA
 
-Alat Windows untuk menyiapkan laptop kantor atau pribadi sekali jalan: pasang banyak aplikasi sekaligus, bersihkan aplikasi bawaan, terapkan optimasi, dan atur pembaruan Windows.
+[![Rilis terbaru](https://img.shields.io/github/v/release/indrautomoputra/aiot_imora?label=rilis)](https://github.com/indrautomoputra/aiot_imora/releases/latest)
 
----
+**All In One Tools** untuk menyiapkan laptop Windows, baik untuk kantor maupun pribadi. Pasang aplikasi, hapus aplikasi bawaan, optimalkan Windows, atur update, dan buat USB bootable dari satu jendela.
 
-## Cara menjalankan
-
-> Jalankan sebagai **Administrator**, karena alat ini mengubah pengaturan sistem.
-
-Buka PowerShell atau Terminal sebagai admin, lalu jalankan:
-
-```ps1
-irm https://imora.site/win | iex
-```
-
-Membuka terminal admin: klik kanan Start lalu pilih *Terminal (Admin)*, atau tekan `Windows`, ketik `Terminal`, lalu `Ctrl + Shift + Enter`.
-
----
-
-## Preview
-
-| Beranda (terang) | Beranda (gelap) |
+| Terang | Gelap |
 |---|---|
-| ![Beranda terang](assets/preview/home-light.png) | ![Beranda gelap](assets/preview/home-dark.png) |
+| ![Beranda tema terang](assets/preview/home-light.png) | ![Beranda tema gelap](assets/preview/home-dark.png) |
 
-| Install aplikasi (terang) | Install aplikasi (gelap) |
-|---|---|
-| ![Install terang](assets/preview/install-light.png) | ![Install gelap](assets/preview/install-dark.png) |
+## Mulai cepat
 
-## Fitur
+1. Klik kanan tombol Start, lalu pilih **Terminal (Admin)** atau **PowerShell (Admin)**.
+2. Jalankan perintah ini:
 
-### Beranda: profil sekali klik
-Pilih profil, lalu tinggal menunggu. Satu klik akan:
-1. membuat titik pemulihan sistem,
-2. menerapkan optimasi Windows standar,
-3. memasang semua aplikasi profil secara berurutan dan tanpa klik "Next".
+   ```powershell
+   irm https://imora.site/win | iex
+   ```
 
-| Profil | Isi |
+3. Di **Beranda**, pilih profil yang sesuai, atau pilih aplikasi sendiri.
+
+Perintah ini selalu menjalankan rilis terbaru. Hak administrator diperlukan karena alat ini mengubah pengaturan sistem.
+
+## Profil sekali klik
+
+Setiap profil membuat titik pemulihan, menerapkan tweak standar, lalu memasang aplikasinya secara otomatis.
+
+| Profil | Aplikasi yang dipasang |
 |---|---|
 | **Kantor IM** | QGIS (LTR), JOSM, Power BI Desktop, Claude, Antigravity, Everything, Filee |
 | **Laptop Pribadi** | Claude, Antigravity, Python 3, Everything, Filee, ArtCraft |
-| **Pilih sendiri** | Buka daftar lengkap dan pilih aplikasi satu per satu |
 
-Isi profil bisa diubah di [config/preset.json](config/preset.json) (`KantorIM`, `Pribadi`).
+Isi profil bisa diubah di [config/preset.json](config/preset.json), pada bagian `KantorIM` dan `Pribadi`.
 
-### Ringkasan menu
+## Isi menu
 
-| Menu | Untuk apa | Contoh yang bisa dilakukan |
-|---|---|---|
-| **Install aplikasi** | Memasang banyak aplikasi sekaligus | Browser, LibreOffice, QGIS, Power BI, Python |
-| **Aplikasi bawaan** | Menghapus aplikasi bawaan Windows | Aplikasi promosi, Bing, Xbox, Solitaire |
-| **Tweak** | Optimasi dan privasi Windows | Matikan telemetri, hapus file sementara |
-| **Config** | Fitur dan perbaikan Windows | WSL, Hyper-V, Sandbox, reset jaringan |
-| **Update Windows** | Mengatur Windows Update | Ditunda agar stabil, bawaan, atau dimatikan |
-| **Backup** | Menyelamatkan data sebelum install ulang | Backup driver, cek kesehatan disk |
-| **ISO & USB** | Membuat USB bootable | Windows, Ubuntu, Fedora, Debian, Mint |
+| Menu | Kegunaan |
+|---|---|
+| **Install aplikasi** | Memasang, memperbarui, atau menghapus banyak aplikasi sekaligus |
+| **Aplikasi bawaan** | Menghapus aplikasi bawaan Windows, atau memasangnya kembali |
+| **Tweak** | Mengatur privasi, performa, dan tampilan Windows |
+| **Config** | Menyalakan fitur Windows, memperbaiki masalah umum, dan memasang skill AI |
+| **Update Windows** | Menunda, mengembalikan, atau mematikan update |
+| **Backup** | Mencadangkan driver, menyimpan profil PC, dan memeriksa kesehatan disk |
+| **ISO & USB** | Membuat USB bootable dan menyesuaikan ISO Windows 11 |
 
 ### Install aplikasi
-- **Pilih banyak sekaligus:** centang aplikasi, lalu klik **Install**. Semua dipasang berurutan tanpa klik "Next".
-- **Cari cepat:** pakai chip kategori atau kolom pencarian (`Ctrl+F`).
-- **Perbarui dan uninstall:** tombol **Perbarui semua aplikasi** dan **Uninstall** ada di bilah bawah.
-- **Sumber paket:** pilih **WinGet** atau **Chocolatey**.
-- **Tanda hijau** di sudut kartu = aplikasi gratis dan open source.
 
-### Aplikasi bawaan
-- Centang aplikasi bawaan Windows yang tidak dipakai, lalu hapus sekaligus.
-- Cocok untuk aplikasi promosi dan aplikasi yang jarang digunakan.
+| Terang | Gelap |
+|---|---|
+| ![Install aplikasi tema terang](assets/preview/install-light.png) | ![Install aplikasi tema gelap](assets/preview/install-dark.png) |
+
+- Pilih dari lebih dari 240 aplikasi, lalu pasang semuanya sekaligus lewat **WinGet** atau **Chocolatey**.
+- Cari dengan `Ctrl+F` atau saring per kategori.
+- Sudut hijau pada kartu menandakan aplikasi gratis dan open source.
 
 ### Tweak
-- **Preset:** Standar, Minimal, atau Lanjutan, tinggal pilih satu.
-- **Isi tweak:** privasi (telemetri, iklan), performa (layanan, file sementara), dan tampilan.
-- **Bisa dibatalkan:** pilih tweak, lalu klik **Batalkan tweak dipilih**.
+
+- Mulai dari pilihan **Standar**, **Minimal**, atau **Lanjutan**, lalu ubah centangnya sesuai kebutuhan.
+- Untuk mengembalikan tweak, centang lalu klik **Batalkan tweak dipilih**.
+- Penghapusan widget, Disk Cleanup, dan penghapusan file sementara tidak bisa dibatalkan dengan tombol itu.
 
 ### Config
-- **Fitur Windows:** WSL, Hyper-V, Windows Sandbox, .NET Framework.
-- **Perbaikan:** reset jaringan, perbaiki Windows Update, perbaiki WinGet.
-- **Pintasan:** panel pengaturan lama (Control Panel, Network, Power, Sound, dan lainnya).
-- **Skill AI untuk ngoding:** pasang Ponytail, UI UX Pro Max, Codebase Memory MCP, Superpowers, dan lainnya sekali klik, atau cari di seluruh katalog [skills.sh](https://skills.sh) dan pasang yang dicentang. Otomatis terpasang ke Claude Code, Codex, Cursor, dan alat AI lain yang ada di PC. Node.js dan Git ikut dipasang jika belum ada.
+
+- **Fitur Windows:** WSL, Hyper-V, Windows Sandbox, .NET Framework, dan lainnya.
+- **Perbaikan:** jaringan, Windows Update, WinGet, sinkronisasi jam, dan file sistem.
+- **Pintasan:** Control Panel, koneksi jaringan, opsi daya, dan panel lama lainnya.
+
+### Skill AI untuk ngoding
+
+Skill adalah panduan tambahan untuk alat AI, misalnya cara mendesain tampilan atau menulis tes. Kartunya ada di menu **Config**.
+
+| Terang | Gelap |
+|---|---|
+| ![Pencarian skill tema terang](assets/preview/skills-light.png) | ![Pencarian skill tema gelap](assets/preview/skills-dark.png) |
+
+- **Cari di skills.sh:** cari di katalog [skills.sh](https://skills.sh), centang yang diinginkan, lalu pasang sekaligus.
+- **Tombol cepat:** Ponytail, UI UX Pro Max, Codebase Memory MCP, Superpowers, Frontend Design, serta React dan panduan web.
+
+Skill dipasang ke alat AI yang terdeteksi di PC, seperti Claude Code, Codex, dan Cursor. Buka alat AI minimal sekali sebelum memasang skill. Node.js dan Git ikut dipasang jika diperlukan dan belum ada.
+
+> [!WARNING]
+> Skill dibuat pihak ketiga dan berjalan dengan izin alat AI Anda. Klik nama skill untuk memeriksa isinya sebelum memasang.
 
 ### Update Windows
-| Pilihan | Artinya |
+
+| Pilihan | Efek |
 |---|---|
-| **Aman dan stabil** (disarankan) | Update fitur ditunda 365 hari, update kualitas 4 hari, driver tidak ikut diperbarui |
-| **Bawaan Windows** | Windows Update kembali berjalan seperti biasa |
-| **Matikan update** | Update otomatis dimatikan (tidak disarankan untuk jangka panjang) |
+| **Aman dan stabil** (disarankan) | Update fitur ditunda 365 hari dan update kualitas 4 hari. Driver tidak ikut diperbarui. |
+| **Bawaan Windows** | Update kembali ke pengaturan Windows. |
+| **Matikan update** | PC tidak menerima perbaikan keamanan selama pilihan ini aktif. |
 
-### Backup
-- **Cek kesehatan disk** sebelum install ulang.
-- **Backup dan restore driver** ke folder atau USB.
-- **Simpan profil PC** (aplikasi dan pengaturan) ke file.
+### ISO & USB
 
-### ISO & USB bootable
-| Mode | Cara kerja |
-|---|---|
-| **USB bootable (semua OS)** | Pilih ISO → pilih USB → Tulis. ISO Linux ditulis langsung (mode DD). ISO Windows disalin ke USB FAT32, dan `install.wim` di atas 4 GB dipecah otomatis. |
-| **Kustomisasi ISO Windows 11** | Buat ISO Windows 11 yang sudah disesuaikan dari ISO resmi. |
+- **USB bootable:** untuk Windows, Ubuntu, Fedora, Debian, Linux Mint, dan OS lain.
+- **Kustomisasi ISO Windows 11:** membuat ISO yang sudah disesuaikan. File ISO asli tidak diubah.
 
-> Menulis ke USB akan **menghapus seluruh isi USB**. Pastikan USB yang dipilih benar.
+> [!CAUTION]
+> Menulis ke USB menghapus seluruh isinya. Pastikan USB yang dipilih sudah benar.
 
-### Lainnya
-- **Bahasa:** Indonesia dan English (tombol **ID/EN** di header).
-- **Tampilan:** tema terang/gelap dan ukuran tulisan yang bisa diatur.
-- **Ekspor/impor pilihan:** konfigurasi yang sama bisa dipakai di laptop lain.
-- **Laporan kondisi PC:** diekspor tanpa mengubah apa pun.
+### Pengaturan lain
 
-## Menjalankan preset tanpa GUI
+- Ganti bahasa (Indonesia atau Inggris), tema, dan ukuran tulisan dari bagian atas jendela.
+- Ekspor pilihan ke file untuk dipakai lagi di PC lain.
+- Ekspor laporan kondisi PC tanpa mengubah apa pun.
+
+## Menjalankan tanpa jendela
+
+Preset tweak bisa diterapkan langsung dari terminal admin:
 
 ```powershell
 & ([ScriptBlock]::Create((irm https://imora.site/win))) -Preset Standard
 ```
 
-Preset yang tersedia: `Standard`, `Minimal`, `Advanced` (lihat [config/preset.json](config/preset.json)). Profil *Kantor IM* dan *Laptop Pribadi* dijalankan dari Beranda di GUI.
+Pilihannya `Standard`, `Minimal`, dan `Advanced`. Profil Kantor IM dan Laptop Pribadi hanya tersedia di Beranda.
 
-## Build dari source
+## Jika ada masalah
+
+1. Buka folder log dengan menempelkan `%LocalAppData%\aiot-imora\logs` di File Explorer.
+2. Buat laporan di [Issues](https://github.com/indrautomoputra/aiot_imora/issues) dan jelaskan langkah yang dilakukan.
+3. Sertakan log terbaru. Periksa dulu dan hapus informasi pribadi di dalamnya.
+
+## Untuk pengembang
 
 ```powershell
 .\Compile.ps1        # menghasilkan aiot-imora.ps1
-.\Compile.ps1 -Run   # build lalu buka GUI (sebagai Administrator)
+.\Compile.ps1 -Run   # menghasilkan, lalu membuka aplikasinya
 ```
 
----
+Ubah file sumbernya, bukan `aiot-imora.ps1`, karena file itu dibuat otomatis. Struktur proyek dijelaskan di [SPEC.md](SPEC.md), dan cara berkontribusi di [CONTRIBUTING.md](.github/CONTRIBUTING.md).
 
-## Disclaimer
+## Lisensi
 
-Project ini terinspirasi dari dan dikembangkan dari [WinUtil](https://github.com/ChrisTitusTech/winutil) karya Chris Titus Tech, dirilis dengan lisensi MIT. Lihat [LICENSE](LICENSE).
+Berlisensi [MIT](LICENSE). Dikembangkan dari [WinUtil](https://github.com/ChrisTitusTech/winutil) karya Chris Titus Tech.
