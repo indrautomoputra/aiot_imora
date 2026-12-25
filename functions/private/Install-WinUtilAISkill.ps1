@@ -9,7 +9,7 @@ function Install-WinUtilAISkill {
         which are installed first when missing.
 
     .PARAMETER Source
-        GitHub repository that holds the skills, as owner/repo
+        GitHub repository that holds the skills, as owner/repo, or the domain of a site that hosts them
 
     .PARAMETER Skill
         Names of the skills to install. Defaults to every skill in the repository.
@@ -20,6 +20,16 @@ function Install-WinUtilAISkill {
 
         [string[]]$Skill = "*"
     )
+
+    # npx.cmd hands its arguments to cmd.exe, and the names can come from a public catalogue
+    if ($Source -notmatch '^[A-Za-z0-9_][A-Za-z0-9_.-]*(/[A-Za-z0-9_.-]+)?\z') {
+        throw "Refused skill source '$Source': it is not owner/repo or a domain."
+    }
+    foreach ($name in $Skill) {
+        if ($name -ne "*" -and $name -notmatch '^[A-Za-z0-9_][A-Za-z0-9_ .:-]*\z') {
+            throw "Refused skill name '$name': it contains unexpected characters."
+        }
+    }
 
     # With no tool to detect, the CLI writes to the folders of all 70+ tools it knows.
     # shortcut: only common tools are listed, add a folder when a user of another one is refused
@@ -52,7 +62,9 @@ function Install-WinUtilAISkill {
     Step-WinUtilJob -Status "Installing skills from $Source" -State "Indeterminate"
     Write-WinUtilLog -Component "Skill" -Message "Installing skills from ${Source}: $($Skill -join ', ')"
 
-    $arguments = @("--yes", "skills@1", "add", $Source, "--global", "--yes", "--skill") + $Skill
+    $location = if ($Source -like "*/*") { $Source } else { "https://$Source" }
+    $names = $Skill | ForEach-Object { if ($_ -like "* *") { "`"$_`"" } else { $_ } }
+    $arguments = @("--yes", "skills@1", "add", $location, "--global", "--yes", "--skill") + $names
     $process = Start-Process -FilePath npx.cmd -ArgumentList $arguments -WorkingDirectory $env:USERPROFILE -NoNewWindow -Wait -PassThru
     if ($process.ExitCode -ne 0) {
         throw "Installing skills from $Source failed with exit code $($process.ExitCode). See the console for the reason."
