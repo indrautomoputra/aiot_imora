@@ -384,5 +384,82 @@
     "InvokeScript": [
       "Start-Process ms-settings:startupapps"
     ]
+  },
+  "WPFPanelSkillsSh": {
+    "Content": "Search skills.sh - Open",
+    "Description": "Search the whole skills.sh catalogue, tick the ones you want, and install them for every AI tool on this PC.",
+    "category": "AI Coding Skills",
+    "panel": "1",
+    "Type": "Button",
+    "ButtonWidth": "300",
+    "InvokeScript": [
+      "Show-WinUtilSkillBrowser"
+    ]
+  },
+  "WPFSkillPonytail": {
+    "Content": "Ponytail - Install",
+    "Description": "Makes the AI write the smallest change that works. Use it with /ponytail.",
+    "category": "AI Coding Skills",
+    "panel": "1",
+    "Type": "Button",
+    "ButtonWidth": "300",
+    "InvokeScript": [
+      "Install-WinUtilAISkill -Source 'DietrichGebert/ponytail'"
+    ]
+  },
+  "WPFSkillUIUXProMax": {
+    "Content": "UI UX Pro Max - Install",
+    "Description": "Design guidance for web and app interfaces: styles, colors, fonts. Its search needs Python 3.",
+    "category": "AI Coding Skills",
+    "panel": "1",
+    "Type": "Button",
+    "ButtonWidth": "300",
+    "InvokeScript": [
+      "Install-WinUtilAISkill -Source 'nextlevelbuilder/ui-ux-pro-max-skill' -Skill 'ui-ux-pro-max'"
+    ]
+  },
+  "WPFSkillCodebaseMemory": {
+    "Content": "Codebase Memory MCP - Install",
+    "Description": "Lets the AI look up project structure without reading every file. Close AI tools first.",
+    "category": "AI Coding Skills",
+    "panel": "1",
+    "Type": "Button",
+    "ButtonWidth": "300",
+    "InvokeScript": [
+      "Install-WinUtilCodebaseMemory"
+    ]
+  },
+  "WPFSkillSuperpowers": {
+    "Content": "Superpowers - Install",
+    "Description": "A full workflow for the AI: plan, write tests, debug, then review.",
+    "category": "AI Coding Skills",
+    "panel": "1",
+    "Type": "Button",
+    "ButtonWidth": "300",
+    "InvokeScript": [
+      "Install-WinUtilAISkill -Source 'obra/superpowers'"
+    ]
+  },
+  "WPFSkillFrontendDesign": {
+    "Content": "Frontend Design - Install",
+    "Description": "Anthropic's skill for interfaces that do not look generic.",
+    "category": "AI Coding Skills",
+    "panel": "1",
+    "Type": "Button",
+    "ButtonWidth": "300",
+    "InvokeScript": [
+      "Install-WinUtilAISkill -Source 'anthropics/skills' -Skill 'frontend-design'"
+    ]
+  },
+  "WPFSkillVercelReact": {
+    "Content": "React and Web Guidelines - Install",
+    "Description": "Vercel's rules for fast React/Next.js code and accessible interfaces.",
+    "category": "AI Coding Skills",
+    "panel": "1",
+    "Type": "Button",
+    "ButtonWidth": "300",
+    "InvokeScript": [
+      "Install-WinUtilAISkill -Source 'vercel-labs/agent-skills' -Skill 'vercel-react-best-practices', 'web-design-guidelines'"
+    ]
   }
 }
