@@ -6,6 +6,8 @@
 [![Bintang](https://img.shields.io/github/stars/indrautomoputra/aiot_imora?label=bintang)](https://github.com/indrautomoputra/aiot_imora)
 [![Kunjungan](https://hits.sh/github.com/indrautomoputra/aiot_imora.svg?label=kunjungan)](https://hits.sh/github.com/indrautomoputra/aiot_imora/)
 
+**Bahasa Indonesia** | [English](README.en.md)
+
 **Siapkan laptop Windows 11 dari satu jendela, dalam bahasa Indonesia.** Pasang aplikasi, hapus aplikasi bawaan, optimalkan Windows, atur update, dan buat USB bootable. Gratis dan open source.
 
 *All-in-one Windows 11 setup tool: install apps, remove bloatware, apply tweaks, and create bootable USBs. Available in Indonesian and English.*
