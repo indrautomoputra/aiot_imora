@@ -1,8 +1,17 @@
 # AIOT IMORA
 
 [![Rilis terbaru](https://img.shields.io/github/v/release/indrautomoputra/aiot_imora?label=rilis)](https://github.com/indrautomoputra/aiot_imora/releases/latest)
+[![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)](#mulai-cepat)
+[![Lisensi MIT](https://img.shields.io/github/license/indrautomoputra/aiot_imora?label=lisensi)](LICENSE)
 
-**All In One Tools** untuk menyiapkan laptop Windows, baik untuk kantor maupun pribadi. Pasang aplikasi, hapus aplikasi bawaan, optimalkan Windows, atur update, dan buat USB bootable dari satu jendela.
+**Siapkan laptop Windows 11 dari satu jendela, dalam bahasa Indonesia.** Pasang aplikasi, hapus aplikasi bawaan, optimalkan Windows, atur update, dan buat USB bootable. Gratis dan open source.
+
+*All-in-one Windows 11 setup tool: install apps, remove bloatware, apply tweaks, and create bootable USBs. Available in Indonesian and English.*
+
+- **Sekali klik:** satu profil menerapkan tweak dan memasang aplikasinya sekaligus.
+- **Lebih dari 240 aplikasi:** dipasang lewat WinGet atau Chocolatey.
+- **Ada jalan kembali:** profil membuat titik pemulihan, dan sebagian besar tweak bisa dibatalkan.
+- **Tanpa instalasi:** cukup satu perintah di terminal.
 
 | Terang | Gelap |
 |---|---|
@@ -119,6 +128,10 @@ Pilihannya `Standard`, `Minimal`, dan `Advanced`. Profil Kantor IM dan Laptop Pr
 1. Buka folder log dengan menempelkan `%LocalAppData%\aiot-imora\logs` di File Explorer.
 2. Buat laporan di [Issues](https://github.com/indrautomoputra/aiot_imora/issues) dan jelaskan langkah yang dilakukan.
 3. Sertakan log terbaru. Periksa dulu dan hapus informasi pribadi di dalamnya.
+
+## Dukung proyek ini
+
+Jika AIOT IMORA membantu, beri ⭐ di [halaman repo](https://github.com/indrautomoputra/aiot_imora) supaya lebih mudah ditemukan orang lain. Saran fitur bisa dikirim lewat [Issues](https://github.com/indrautomoputra/aiot_imora/issues/new/choose).
 
 ## Untuk pengembang
 
