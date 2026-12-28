@@ -3,6 +3,8 @@
 [![Rilis terbaru](https://img.shields.io/github/v/release/indrautomoputra/aiot_imora?label=rilis)](https://github.com/indrautomoputra/aiot_imora/releases/latest)
 [![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)](#mulai-cepat)
 [![Lisensi MIT](https://img.shields.io/github/license/indrautomoputra/aiot_imora?label=lisensi)](LICENSE)
+[![Bintang](https://img.shields.io/github/stars/indrautomoputra/aiot_imora?label=bintang)](https://github.com/indrautomoputra/aiot_imora)
+[![Kunjungan](https://hits.sh/github.com/indrautomoputra/aiot_imora.svg?label=kunjungan)](https://hits.sh/github.com/indrautomoputra/aiot_imora/)
 
 **Siapkan laptop Windows 11 dari satu jendela, dalam bahasa Indonesia.** Pasang aplikasi, hapus aplikasi bawaan, optimalkan Windows, atur update, dan buat USB bootable. Gratis dan open source.
 
